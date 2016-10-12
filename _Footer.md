@@ -1,1 +1,1 @@
-Quelle: (bitte einfügen)
+no footer
