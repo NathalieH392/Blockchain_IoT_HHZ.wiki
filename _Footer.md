@@ -1,1 +1,1 @@
-no footer
+**Team Mitglieder:** X, Y, Z
