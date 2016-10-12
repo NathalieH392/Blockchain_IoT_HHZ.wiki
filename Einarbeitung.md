@@ -14,6 +14,6 @@ Basisinformationen zu Bitcoin
 
 # Weitere Anwendungsmöglichkeiten
 
-* Anwendungsmöglichkeit a
-* Anwendungsmöglichkeit b
-* Anwendungsmöglichkeit c
+* Blockchain Anwendungsmöglichkeit a
+* Blockchain Anwendungsmöglichkeit b
+* Blockchain Anwendungsmöglichkeit c
