@@ -6,9 +6,11 @@ Basisinformationen zu Blockchain
 
 * [Blockchain (Wikipedia)] (https://de.wikipedia.org/wiki/Blockchain)
 
-# Smart Contracting
+# Smart Contract
 
-Basisinformationen zu Smart Contracting
+Basisinformationen zu Smart Contract
+
+* [Smart Contract (Wikipedia)] (https://de.wikipedia.org/wiki/Smart_Contract)
 
 # Bitcoin
 
