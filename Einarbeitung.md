@@ -22,6 +22,6 @@ Basisinformationen zu **Bitcoin**
 
 Überblick über Anwendungsmöglichkeiten von Blockchain: [FAZ.net] (http://www.faz.net/aktuell/finanzen/meine-finanzen/sparen-und-geld-anlegen/die-vielen-anwendungsmoeglichkeiten-von-blockchain-14389557.html)
 
-* Blockchain Anwendungsmöglichkeit *"Name 1"*
+* Blockchain Anwendungsmöglichkeit ***"Name 1"***
 * Blockchain Anwendungsmöglichkeit *"Name 2"*
 * Blockchain Anwendungsmöglichkeit *"Name 3"*
