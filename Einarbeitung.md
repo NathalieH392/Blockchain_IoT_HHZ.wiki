@@ -4,6 +4,8 @@ Grundlagen zu Blockchain im IoT Umfeld
 
 Basisinformationen zu Blockchain
 
+* [Wikipedia Blockchain] (https://de.wikipedia.org/wiki/Blockchain)
+
 # Smart Contracting
 
 Basisinformationen zu Smart Contracting
