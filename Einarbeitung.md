@@ -14,6 +14,8 @@ Basisinformationen zu Smart Contract
 
 # Bitcoin
 
+* [Bitcoin (Wikipedia)] (https://de.wikipedia.org/wiki/Bitcoin)
+
 Basisinformationen zu Bitcoin
 
 # Weitere Anwendungsmöglichkeiten
