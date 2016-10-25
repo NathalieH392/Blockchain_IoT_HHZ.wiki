@@ -22,7 +22,7 @@
 -
 
 
-## 2. Team Entwicklung
+# 2. Team Entwicklung
 (Schnittstelle: Sven Sommer)
 
 ## Christopher Bernsdorf:
