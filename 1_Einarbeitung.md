@@ -12,6 +12,10 @@ https://www.retarus.com/blog/de/was-ist-blockchain-und-was-ist-so-spannend-an-bl
 # Smart Contract
 
 Basisinformationen zu **Smart Contract**
+Smart Contracts sind Transaktionsprotokolle, mit derer Hilfe die Autonomie von Software und von Softwarebetriebene Hardware für die Überprüfung und Durchführung von Vertragsverhandlungen und die automatisierte Unterstützung bei Vertragsausführungen ermöglicht wird. Smart Contracts haben in der Regel eine Benutzerschnittstelle über welche die Logik vertraglicher Regelungen technisch dargestellt werden können. Somit können viele Arten von Vertragsklauseln automatisiert ausgeführt bzw. durchsetzt werden. Dabei entstehen Möglichkeiten wie, dass Menschen ohne Einflüsse von menschlichem Wirken mit Maschinen bzw. Objekten interagieren können. Diese Interaktionen erfolgen mit der Hilfe von Protokollen, welche das Programm auf festgelegte Abfragen seitens eines Menschen anwenden kann, wie zum Beispiel die Buchung eines Hotelzimmers.
+
+Quellen:
+https://www.datenschutzbeauftragter-info.de/smart-contracts-vertragsabwicklung-durch-computer/
 
 * [Smart Contract (Wikipedia)] (https://de.wikipedia.org/wiki/Smart_Contract)
 
