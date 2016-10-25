@@ -1,22 +1,22 @@
 # 1. Team Business
 (Schnittstelle: Nathalie Hasreiter)
 
-## Daniel Kranz:
+### Daniel Kranz:
 -
 -
 -
 
-## Kimia Faghihi:
+### Kimia Faghihi:
 -
 -
 -
 
-## Nathalie Hasreiter: 
+### Nathalie Hasreiter: 
 - Schnittstellenkommunikation zwischen Team Business & Team Entwicklung (Sven Sommer)
 - Lead für "Entwurfsprinzipien"
 - Support für "Einordnung in IoT Architekturen", Lead Sven Sommer
 
-## Raphael Schlosser:
+### Raphael Schlosser:
 -
 -
 -
@@ -25,17 +25,14 @@
 # 2. Team Entwicklung
 (Schnittstelle: Sven Sommer)
 
-## Christopher Bernsdorf:
+### Christopher Bernsdorf:
 -
 -
 -
 
-## Mate Skako:
+### Mate Skako:
 -
 -
 -
 
-## Sven Sommer:
-- Schnittstellenkommunikation zwischen Team Entwicklung & Team Business (Nathalie Hasreiter)
--
--
+### Sven Sommer:
