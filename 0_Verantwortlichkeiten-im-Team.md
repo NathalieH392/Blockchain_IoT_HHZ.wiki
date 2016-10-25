@@ -13,7 +13,7 @@
 
 ### Nathalie Hasreiter: 
 - Schnittstellenkommunikation zwischen Team Business & Team Entwicklung (Sven Sommer)
-- Lead für "Entwurfsprinzipien"
+- Lead für "Entwurfsprinzipien", Support Sven Sommer
 - Support für "Einordnung in IoT Architekturen", Lead Sven Sommer
 
 ### Raphael Schlosser:
