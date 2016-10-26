@@ -25,3 +25,5 @@ https://www.datenschutzbeauftragter-info.de/smart-contracts-vertragsabwicklung-d
 *IoT and Blockchain Used for Security, Identity, Coordination and Privacy* <br>
 **AirBnB:** Die Haustür Öffnen ohne dritte Partei über den Smartphone als Device mit Wifi, mobiles Internet, Bluetooth, etc. und ein Chip der in die Tür eingebettet ist und Blockchain als die dahinter liegende Technologie für den Security-Aspekt. <br>
 **Car2Go:** Für den Prozess wie sich die Autotür für den Fahrer öffnet oder für die Pay-as-you-Drive Methode. <br>
+
+# IBM Bluemix
