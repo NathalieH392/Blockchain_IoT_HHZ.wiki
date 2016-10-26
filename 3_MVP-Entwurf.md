@@ -1,6 +1,13 @@
 # Vorstellung der Projektidee
 Text Text Text
 
+# Beschreibung der Anwendung
+## Canvas Modelle
+Text/Bild
+
+## BPM
+Text/Bild
+
 # Entwurf eines MVP (Minimum Viable Product)
 Text Text Text
 
