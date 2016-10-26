@@ -1,4 +1,9 @@
-# 1. Team Business
+# 1. Aufgabenstellung der Projektarbeit
+(s. Skript)
+
+# 2. Verantwortlichkeiten in den Teams
+
+## 2.1 Team Business
 (Schnittstelle: Nathalie Hasreiter)
 
 ### Daniel Kranz:
@@ -22,7 +27,7 @@
 -
 
 
-# 2. Team Entwicklung
+## 2.2 Team Entwicklung
 (Schnittstelle: Sven Sommer)
 
 ### Christopher Bernsdorf:
