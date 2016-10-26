@@ -20,13 +20,11 @@ Smart Contracts sind Transaktionsprotokolle, mit derer Hilfe die Autonomie von S
 Quelle: <br>
 https://www.datenschutzbeauftragter-info.de/smart-contracts-vertragsabwicklung-durch-computer/
 
-* [Smart Contract (Wikipedia)] (https://de.wikipedia.org/wiki/Smart_Contract)
 
 # Bitcoin
 
 Basisinformationen zu **Bitcoin**
 
-* [Bitcoin (Wikipedia)] (https://de.wikipedia.org/wiki/Bitcoin)
 
 # Weitere Anwendungsmöglichkeiten
 
