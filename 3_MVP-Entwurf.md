@@ -16,7 +16,7 @@ Text/Bild
 ## 2.2 BPM
 Text/Bild
 
-# 3. Entwurf eines MVP (Minimum Viable Product)
+# 3. Entwurf eines MVP
 Text Text Text
 
 # 4. Entwurfsprinzipien
