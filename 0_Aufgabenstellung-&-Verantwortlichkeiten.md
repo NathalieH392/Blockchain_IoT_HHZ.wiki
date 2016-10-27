@@ -1,10 +1,14 @@
 # 1. Aufgabenstellung der Projektarbeit
-- Einarbeitung: Blockchain (BC) Technologie und Smart Contracts
-- Analyse von Einsatz- / Anwendungsmöglichkeiten von BC für IoT
-- Entwurf eines MVP
-- Dokumentation der Entwurf- und Entwicklungsprozess, Entwurfsprinzipien, Einordnung in IoT Architekturen, geschäftsrelevanter Beitrag nach E. Fleisch, sowie Einsatz von Werkzeuge zur Beschreibung der Anwendung, z.B. Canvas Modelle, BPM, u.a.
-- Prototypische Implementierung des MVP mit Bluemix
-- Präsentation: kurzer Foliensatz, Demo, Link zum Repository
+1. Einarbeitung:
+* - Definition Blockchain (BC) Technologie und Smart Contracts
+* - Analyse von Einsatz- / Anwendungsmöglichkeiten von BC für IoT
+2. Eine Blockchain basierte IoT Anwendung prototypisch mit IBM Bluemix implementieren:
+* - Entwurf eines MVP
+* - Dokumentation der Entwurf- und Entwicklungsprozess:
+* * - Verbindung zu den Inhalten der Vorlesung, d.h. Entwurfsprinzipien, Einordnung in IoT Architekturen, geschäftsrelevanter Beitrag nach E. Fleisch
+* * - Einsatz von Werkzeuge zur Beschreibung der Anwendung, z.B. Canvas Modelle, BPM, u.a.
+* - Prototypische Implementierung des MVP mit Bluemix
+3. Präsentation: kurzer Foliensatz, Demo, Link zum Repository
 
 # 2. Verantwortlichkeiten in den Teams
 
