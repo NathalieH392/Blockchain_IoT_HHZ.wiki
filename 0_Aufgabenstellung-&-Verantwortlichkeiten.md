@@ -24,7 +24,7 @@
 -
 
 ### Kimia Faghihi:
-- Einführung zur Blockchain Technologie, Smart Contracts und IBM Bluemix
+- Allgemeine Einführung zur Blockchain Technologie, Smart Contracts und IBM Bluemix
 - Evtl. Support bei der Analyse von Einsatz-/Anwendungsmöglichkeiten von Blockchain für IoT, Lead Raphael Schlosser
 - Dokumentation der Entwurf- und Entwicklungsprozess in GitHub: Aufgabenstellung, Struktur und Nachvollziehbarkeit: Vorgehen in Bild und Text
 
