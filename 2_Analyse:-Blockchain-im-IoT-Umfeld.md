@@ -1,7 +1,7 @@
 # Anwendungsmöglichkeiten der Blockchain Technologie
 
 ## 1. Bitcoin
-Text Text Text (Was ist Blockchain?)
+Text Text Text (Was ist Bitcoin?)
 
 ## 2. Allgemeine Einsatzmöglichkeiten
 [FAZ.net] (http://www.faz.net/aktuell/finanzen/meine-finanzen/sparen-und-geld-anlegen/die-vielen-anwendungsmoeglichkeiten-von-blockchain-14389557.html)
