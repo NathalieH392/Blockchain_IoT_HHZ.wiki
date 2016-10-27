@@ -6,6 +6,7 @@
 2 Eine Blockchain basierte IoT Anwendung prototypisch mit IBM Bluemix implementieren:
 - Entwurf eines MVP
 - Dokumentation der Entwurf- und Entwicklungsprozess:
+ - Nachvollziehbbarkeit: Vorgehen in Bild und Text
  - Verbindung zu den Inhalten der Vorlesung, d.h. Entwurfsprinzipien, Einordnung in IoT Architekturen, geschäftsrelevanter Beitrag nach E. Fleisch
  - Einsatz von Werkzeuge zur Beschreibung der Anwendung, z.B. Canvas Modelle, BPM, u.a.
 - Prototypische Implementierung des MVP mit Bluemix
