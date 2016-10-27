@@ -1,5 +1,10 @@
 # 1. Aufgabenstellung der Projektarbeit
-(s. Skript)
+- Einarbeitung: Blockchain (BC) Technologie und Smart Contracts
+- Analyse von Einsatz- / Anwendungsmöglichkeiten von BC für IoT
+- Entwurf eines MVP
+- Dokumentation der Entwurf- und Entwicklungsprozess, Entwurfsprinzipien, Einordnung in IoT Architekturen, geschäftsrelevanter Beitrag nach E. Fleisch, sowie Einsatz von Werkzeuge zur Beschreibung der Anwendung, z.B. Canvas Modelle, BPM, u.a.
+- Prototypische Implementierung des MVP mit Bluemix
+- Präsentation: kurzer Foliensatz, Demo, Link zum Repository
 
 # 2. Verantwortlichkeiten in den Teams
 
@@ -13,7 +18,7 @@
 
 ### Kimia Faghihi:
 - Allgemeine Einführung und Definitionen zur Blockchain Technologie, Smart Contracts und IBM Bluemix
-- Dokumentation in GitHub: Aufgabenstellung, Struktur und Nachvollziehbarkeit, sowie Vorgehen in Bild und Text
+- Dokumentation der Entwurf- und Entwicklungsprozess in GitHub: Aufgabenstellung, Struktur und Nachvollziehbarkeit: Vorgehen in Bild und Text
 - Evtl. Support bei der Analyse von Einsatz-/Anwendungsmöglichkeiten von Blockchain für IoT, Lead Raphael Schlosser
 
 ### Nathalie Hasreiter: 
