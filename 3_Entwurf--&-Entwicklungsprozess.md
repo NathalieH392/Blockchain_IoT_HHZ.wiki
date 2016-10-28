@@ -33,6 +33,7 @@ Text Text Text
 
 # 5. Einordnung in IoT Architekturen
 ![](http://blog.cobia.net/cobiacomm/wp-content/uploads/2014/05/iot-refarch.png)
+[Quelle](http://wso2.com/whitepapers/a-reference-architecture-for-the-internet-of-things/)
 
 ## 1. The Device Layer
 The bottom layer of the architecture is the device layer. Devices can be of various types, but in order to be considered as IoT devices, they must have some communications that either indirectly or directly attaches to the Internet. Examples of direct connections are
