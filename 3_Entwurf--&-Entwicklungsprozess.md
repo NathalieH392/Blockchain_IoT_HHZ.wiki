@@ -34,8 +34,7 @@ Text Text Text
 # 5. Einordnung in IoT Architekturen
 ![](http://blog.cobia.net/cobiacomm/wp-content/uploads/2014/05/iot-refarch.png)
 
-1. The Device Layer
-
+## 1. The Device Layer
 The bottom layer of the architecture is the device layer. Devices can be of various types, but in order to be considered as IoT devices, they must have some communications that either indirectly or directly attaches to the Internet. Examples of direct connections are
 * Arduino with Arduino Ethernet connection
 * Arduino Yun with a Wi-Fi connection
@@ -55,7 +54,7 @@ For the reference architecture we recommend that every device has a UUID (prefer
 
 The specification is based on HTTP; however, (as we will discuss in the communications section) the reference architecture also supports these flows over MQTT.
 
-2. The Communications Layer
+## 2. The Communications Layer
 
 The communication layer supports the connectivity of the devices. There are multiple potential protocols for communication between the devices and the cloud. The most wellknown three potential protocols are
 * HTTP/HTTPS (and RESTful approaches on those)
@@ -89,7 +88,7 @@ For the reference architecture we once again recommend using MQTT as a protocol 
 
 Note that while there is some support for WebSockets on small controllers, such as Arduino, the combination of network code, HTTP and WebSockets would utilize most of the available code space on a typical Arduino 8-bit device. Therefore, we only recommend the use of WebSockets on the larger 32-bit devices.
 
-3. The Aggregation/Bus Layer
+## 3. The Aggregation/Bus Layer
 
 An important layer of the architecture is the layer that aggregates and brokers communications. This is an important layer for three reasons:
 
@@ -101,7 +100,7 @@ The aggregation/bus layer provides these capabilities as well as adapting into l
 
 Finally the aggregation/bus layer needs to perform two key security roles. It must be able to act as an OAuth2 Resource Server (validating Bearer Tokens and associated resource access scopes). It must also be able to act as a policy enforcement point (PEP) for policy-based access. In this model, the bus makes requests to the identity and access management layer to validate access requests. The identity and access management layer acts as a policy decision point (PDP) in this process. The bus layer then implements the results of these calls to the PDP to either allow or disallow resource access.
 
-4. The Event Processing and Analytics Layer
+## 4. The Event Processing and Analytics Layer
 
 This layer takes the events from the bus and provides the ability to process and act upon these events. A core capability here is the requirement to store the data into a database. This may happen in three forms. The traditional model here would be to write a serverside application, e.g. this could be a JAX-RS application backed by a database. However, there are many approaches where we can support more agile approaches. The first of these is to use a big data analytics platform. This is a cloud-scalable platform that supports technologies such as Apache Hadoop to provide highly scalable mapreduce analytics on the data coming from the devices. The second approach is to support complex event processing to initiate near real-time activities and actions based on data from the devices and from the rest of the system.
 
@@ -111,7 +110,7 @@ Our recommended approach in this space is to use the following approaches:
 * Complex event processing for fast in-memory processing and near real-time reaction and autonomic actions based on the data and activity of devices and other systems
 * In addition, this layer may support traditional application processing platforms, such as Java Beans, JAX-RS logic, message-driven beans, or alternatives, such as node.js, PHP, Ruby or Python.
 
-5. Client/External Communications Layer
+## 5. Client/External Communications Layer
 
 The reference architecture needs to provide a way for these devices to communicate outside of the device-oriented system. This includes three main approaches. Firstly, we need the ability to create web-based front-ends and portals that interact with devices and with the event-processing layer. Secondly, we need the ability to create dashboards that offer views into analytics and event processing. Finally, we need to be able to interact with systems outside this network using machine-to-machine communications (APIs). These APIs need to be managed and controlled and this happens in an API management system.
 
@@ -124,7 +123,7 @@ The API management layer provides three main functions:
 * The second is a gateway that manages access to the APIs, performing access control checks (for external requests) as well as throttling usage based on policies. It also performs routing and load-balancing;
 * The final aspect is that the gateway publishes data into the analytics layer where it is stored as well as processed to provide insights into how the APIs are used.
 
-6. Device Management
+## 6. Device Management
 Device management (DM) is handled by two components. A server-side system (the device manager) communicates with devices via various protocols and provides both individual and bulk control of devices. It also remotely manages software and applications deployed on the device. It can lock and/or wipe the device if necessary. The device manager works in conjunction with the device management agents. There are multiple different agents for different platforms and device types.
 
 The device manager also needs to maintain the list of device identities and map these into owners. It must also work with the identity and access management layer to manage access controls over devices (e.g. who else can manage the device apart from the owner, how much control does the owner have vs. the administrator, etc.)
@@ -142,7 +141,7 @@ Fully managed devices are those that run a full DM agent. A full DM agent suppor
 Non-managed devices can communicate with the rest of the network, but have no agent involved. These may include 8-bit devices where the constraints are too small to support the agent. The device manager may still maintain information on the availability and location of the device if this is available.
 Semi-managed devices are those that implement some parts of the DM (e.g. feature control, but not software management).
 
-7. Identity and Access Management
+## 7. Identity and Access Management
 
 The final layer is the identity and access management layer. This layer needs to provide the following services:
 * OAuth2 token issuing and validation
