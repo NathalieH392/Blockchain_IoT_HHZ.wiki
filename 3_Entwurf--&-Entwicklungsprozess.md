@@ -32,7 +32,127 @@ Text Text Text
 Text Text Text
 
 # 5. Einordnung in IoT Architekturen
-Text Text Text
+![](http://blog.cobia.net/cobiacomm/wp-content/uploads/2014/05/iot-refarch.png)
+
+1. The Device Layer
+
+The bottom layer of the architecture is the device layer. Devices can be of various types, but in order to be considered as IoT devices, they must have some communications that either indirectly or directly attaches to the Internet. Examples of direct connections are
+* Arduino with Arduino Ethernet connection
+* Arduino Yun with a Wi-Fi connection
+* Raspberry Pi connected via Ethernet or Wi-Fi
+* Intel Galileo connected via Ethernet or Wi-Fi Examples of indirectly connected device include
+* ZigBee devices connected via a ZigBee gateway
+* Bluetooth or Bluetooth Low Energy devices connecting via a mobile phone
+* Devices communicating via low power radios to a Raspberry Pi
+
+Each device typically needs an identity. The identity may be one of the following:
+* A unique identifier (UUID) burnt into the device (typically part of the System-on-Chip, or provided by a secondary chip)
+* A UUID provided by the radio subsystem (e.g. Bluetooth identifier, Wi-Fi MAC address)
+* An OAuth2 Refresh/Bearer Token (this may be in addition to one of the above)
+* An identifier stored in nonvolatile memory such as EEPROM
+
+For the reference architecture we recommend that every device has a UUID (preferably an unchangeable ID provided by the core hardware) as well as an OAuth2 Refresh and Bearer token stored in EEPROM.
+
+The specification is based on HTTP; however, (as we will discuss in the communications section) the reference architecture also supports these flows over MQTT.
+
+2. The Communications Layer
+
+The communication layer supports the connectivity of the devices. There are multiple potential protocols for communication between the devices and the cloud. The most wellknown three potential protocols are
+* HTTP/HTTPS (and RESTful approaches on those)
+* MQTT 3.1/3.1.1
+* Constrained application protocol (CoAP)
+
+Let's take a quick look at each of these protocols in turn.
+
+HTTP is well known, and there are many libraries that support it. Because it is a simple textbased protocol, many small devices such as 8-bit controllers can only partially support the protocol – for example enough code to POST or GET a resource. The larger 32-bit based devices can utilize full HTTP client libraries that properly implement the whole protocol.
+
+There are several protocols optimized for IoT use. The two best known are MQTT6 and CoAP7. MQTT was invented in 1999 to solve issues in embedded systems and SCADA. It has been through some iterations and the current version (3.1.1) is undergoing standardization in the OASIS MQTT Technical Committee8. MQTT is a publish-subscribe messaging system based on a broker model. The protocol has a very small overhead (as little as 2 bytes per message), and was designed to support lossy and intermittently connected networks. MQTT was designed to flow over TCP. In addition there is an associated specification designed for ZigBee-style networks called MQTT-SN (Sensor Networks).
+
+CoAP is a protocol from the IETF that is designed to provide a RESTful application protocol modeled on HTTP semantics, but with a much smaller footprint and a binary rather than a text-based approach. CoAP is a more traditional client-server approach rather than a brokered approach. CoAP is designed to be used over UDP.
+
+For the reference architecture we have opted to select MQTT as the preferred device communication protocol, with HTTP as an alternative option.
+
+The reasons to select MQTT and not CoAP at this stage are
+* Better adoption and wider library support for MQTT;
+* Simplified bridging into existing event collection and event processing systems; and
+* Simpler connectivity over firewalls and NAT networks
+
+However, both protocols have specific strengths (and weaknesses) and so there will be some situations where CoAP may be preferable and could be swapped in.
+
+In order to support MQTT we need to have an MQTT broker in the architecture as well as device libraries. We will discuss this with regard to security and scalability later.
+
+One important aspect with IoT devices is not just for the device to send data to the cloud/ server, but also the reverse. This is one of the benefits of the MQTT specification: because it is a brokered model, clients connect an outbound connection to the broker, whether or not the device is acting as a publisher or subscriber. This usually avoids firewall problems because this approach works even behind firewalls or via NAT.
+
+In the case where the main communication is based on HTTP, the traditional approach for sending data to the device would be to use HTTP Polling. This is very inefficient and costly, both in terms of network traffic as well as power requirements. The modern replacement for this is the WebSocket protocol9 that allows an HTTP connection to be upgraded into a full two-way connection. This then acts as a socket channel (similar to a pure TCP channel) between the server and client. Once that has been established, it is up to the system to choose an ongoing protocol to tunnel over the connection.
+
+For the reference architecture we once again recommend using MQTT as a protocol with WebSockets. In some cases, MQTT over WebSockets will be the only protocol. This is because it is even more firewall-friendly than the base MQTT specification as well as supporting pure browser/JavaScript clients using the same protocol.
+
+Note that while there is some support for WebSockets on small controllers, such as Arduino, the combination of network code, HTTP and WebSockets would utilize most of the available code space on a typical Arduino 8-bit device. Therefore, we only recommend the use of WebSockets on the larger 32-bit devices.
+
+3. The Aggregation/Bus Layer
+
+An important layer of the architecture is the layer that aggregates and brokers communications. This is an important layer for three reasons:
+
+* The ability to support an HTTP server and/or an MQTT broker to talk to the devices;
+* The ability to aggregate and combine communications from different devices and to route communications to a specific device (possibly via a gateway)
+* The ability to bridge and transform between different protocols, e.g. to offer HTTPbased APIs that are mediated into an MQTT message going to the device.
+
+The aggregation/bus layer provides these capabilities as well as adapting into legacy protocols. The bus layer may also provide some simple correlation and mapping from different correlation models (e.g. mapping a device ID into an owner’s ID or vice-versa).
+
+Finally the aggregation/bus layer needs to perform two key security roles. It must be able to act as an OAuth2 Resource Server (validating Bearer Tokens and associated resource access scopes). It must also be able to act as a policy enforcement point (PEP) for policy-based access. In this model, the bus makes requests to the identity and access management layer to validate access requests. The identity and access management layer acts as a policy decision point (PDP) in this process. The bus layer then implements the results of these calls to the PDP to either allow or disallow resource access.
+
+4. The Event Processing and Analytics Layer
+
+This layer takes the events from the bus and provides the ability to process and act upon these events. A core capability here is the requirement to store the data into a database. This may happen in three forms. The traditional model here would be to write a serverside application, e.g. this could be a JAX-RS application backed by a database. However, there are many approaches where we can support more agile approaches. The first of these is to use a big data analytics platform. This is a cloud-scalable platform that supports technologies such as Apache Hadoop to provide highly scalable mapreduce analytics on the data coming from the devices. The second approach is to support complex event processing to initiate near real-time activities and actions based on data from the devices and from the rest of the system.
+
+Our recommended approach in this space is to use the following approaches:
+* Highly scalable, column-based data storage for storing events
+* Map-reduce for long-running batch-oriented processing of data
+* Complex event processing for fast in-memory processing and near real-time reaction and autonomic actions based on the data and activity of devices and other systems
+* In addition, this layer may support traditional application processing platforms, such as Java Beans, JAX-RS logic, message-driven beans, or alternatives, such as node.js, PHP, Ruby or Python.
+
+5. Client/External Communications Layer
+
+The reference architecture needs to provide a way for these devices to communicate outside of the device-oriented system. This includes three main approaches. Firstly, we need the ability to create web-based front-ends and portals that interact with devices and with the event-processing layer. Secondly, we need the ability to create dashboards that offer views into analytics and event processing. Finally, we need to be able to interact with systems outside this network using machine-to-machine communications (APIs). These APIs need to be managed and controlled and this happens in an API management system.
+
+The recommended approach to building the web front end is to utilize a modular front-end architecture, such as a portal, which allows simple fast composition of useful UIs. Of course the architecture also supports existing Web server-side technology, such as Java Servlets/ JSP, PHP, Python, Ruby, etc. Our recommended approach is based on the Java framework and the most popular Java-based web server, Apache Tomcat.
+
+The dashboard is a re-usable system focused on creating graphs and other visualizations of data coming from the devices and the event processing layer.
+
+The API management layer provides three main functions:
+* The first is that it provides a developer-focused portal (as opposed to the userfocused portal previously mentioned), where developers can find, explore, and subscribe to APIs from the system. There is also support for publishers to create, version, and manage the available and published APIs;
+* The second is a gateway that manages access to the APIs, performing access control checks (for external requests) as well as throttling usage based on policies. It also performs routing and load-balancing;
+* The final aspect is that the gateway publishes data into the analytics layer where it is stored as well as processed to provide insights into how the APIs are used.
+
+6. Device Management
+Device management (DM) is handled by two components. A server-side system (the device manager) communicates with devices via various protocols and provides both individual and bulk control of devices. It also remotely manages software and applications deployed on the device. It can lock and/or wipe the device if necessary. The device manager works in conjunction with the device management agents. There are multiple different agents for different platforms and device types.
+
+The device manager also needs to maintain the list of device identities and map these into owners. It must also work with the identity and access management layer to manage access controls over devices (e.g. who else can manage the device apart from the owner, how much control does the owner have vs. the administrator, etc.)
+
+There are three levels of device: non-managed, semi-managed and fully managed (NM, SM,FM).
+
+Fully managed devices are those that run a full DM agent. A full DM agent supports:
+* Managing the software on the device
+* Enabling/disabling features of the device (e.g. camera, hardware, etc.)
+* Management of security controls and identifiers
+* Monitoring the availability of the device
+* Maintaining a record of the device’s location if available
+* Locking or wiping the device remotely if the device is compromised, etc.
+
+Non-managed devices can communicate with the rest of the network, but have no agent involved. These may include 8-bit devices where the constraints are too small to support the agent. The device manager may still maintain information on the availability and location of the device if this is available.
+Semi-managed devices are those that implement some parts of the DM (e.g. feature control, but not software management).
+
+7. Identity and Access Management
+
+The final layer is the identity and access management layer. This layer needs to provide the following services:
+* OAuth2 token issuing and validation
+* Other identity services including SAML2 SSO and OpenID Connect support for identifying inbound requests from the Web layer
+* XACML PDP
+* Directory of users (e.g. LDAP)
+* Policy management for access control (policy control point)
+
+The identity layer may of course have other requirements specific to the other identity and access management for a given instantiation of the reference architecture. In this section we have outlined the major components of the reference architecture as well as specific decisions we have taken around technologies. These decisions are motivated by the specific requirements of IoT architectures as well as best practices for building agile, evolvable, scalable Internet architectures. Of course there are other options, but this reference architecture utilizes proven approaches that are known to be successful in real-life IoT projects we have worked on.
+
 
 # 6. Geschäftsrelevanter Beitrag der Applikation nach E. Fleisch
 Text Text Text
