@@ -53,6 +53,7 @@
 -
 
 ### Sven Sommer:
--
--
--
+- Schnittstellenkommunikation zwischen Team Business & Team Entwicklung
+- Einordnung und Beschreibung der Projektidee
+- Lead bei der IoT Referenz Architekturen
+- Implementierung des Use Cases in IBM Bluemix
