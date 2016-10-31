@@ -28,7 +28,12 @@ Sub­jekt­ori­en­tier­tes Busi­ness Pro­cess Ma­nage­ment (S-BPM) ist ei
 * Em­pa­thie in Pro­zess­de­sign und Ad­ap­tion: Die sub­jekt­ori­en­tierte Pro­zess­sicht ge­stattet je­dem Pro­zess­be­tei­lig­ten, sich nur mit den für ihn re­le­van­ten Schritten zu be­schäf­ti­gen. Diese ein­fa­che Struk­tur mit nur we­ni­gen Ele­men­ten er­laubt es – auch ohne tiefe Kennt­nisse in Pro­zess­de­sign –, den Pro­zess in kur­zer Zeit zu ver­ste­hen und da­mit auch prak­tisch ar­bei­ten zu kön­nen.
 
 # 3. Entwurf eines MVP
-Text Text Text
+
+![](https://i.imgsafe.org/74a409d4ad.jpg)
+
+![](https://i.imgsafe.org/74a45463e6.jpg)
+
+![](https://i.imgsafe.org/74a4551d99.jpg)
 
 # 4. Entwurfsprinzipien
 Text Text Text
