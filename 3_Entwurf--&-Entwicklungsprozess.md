@@ -13,7 +13,7 @@ Um den Use Case auch umsetzen zu können, haben wir uns eine Alternative überle
 
 # 2. Beschreibung der Anwendung
 ## 2.1 Canvas Modelle
-Text/Bild
+Picture/Text
 
 ## 2.2 S-BPM
 Ich würde hier wieder S-BPM nehmen, so wie in dem Modul IT Management. Hier eine kleine Beschreibung:
