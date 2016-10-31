@@ -29,10 +29,16 @@ Sub­jekt­ori­en­tier­tes Busi­ness Pro­cess Ma­nage­ment (S-BPM) ist ei
 
 # 3. Entwurf eines MVP
 
-![](https://i.imgsafe.org/74a409d4ad.jpg)
-
+**Product Vision Board**
+As a first step, the product vision board is built to define the vision. The vision is created by elaborating on the target group and their anticipated (validated by tests) needs. To overcome those needs a product with its capabilities is explained.
 ![](https://i.imgsafe.org/74a45463e6.jpg)
 
+**Lean Canvas Model**
+The Lean Canvas Model takes the reader from the actual problem of the user to the solution with its key metrics and the USP, which is in the center of the whole framework. The unfair advantage is a component, which cannot be copied quickly. Furthermore, channels and segments are define for Marketing activities. Costs and revenue streams are listed below.
+![](https://i.imgsafe.org/74a409d4ad.jpg)
+
+**Value Proposition Canvas**
+The Value Proposition Canvas indeed develops out of the Lean Canvas. It focuses on the customer's job, his pains and gains and what the solution/product changes.
 ![](https://i.imgsafe.org/74a4551d99.jpg)
 
 # 4. Entwurfsprinzipien
