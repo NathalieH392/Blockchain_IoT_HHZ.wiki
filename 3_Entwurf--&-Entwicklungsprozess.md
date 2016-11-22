@@ -1,9 +1,8 @@
-# 1. Presentation of idea
+# 1. Presentation of Idea
 ## 1.1 Background
-The 'use case' of the project aims at making selling of private-owned cars more transparent. As of now it often happens that the buyer gets fooled by the seller. The main cause for this is that seller frequently change the mileage status. According to a report in the  [Computerwoche](http://www.computerwoche.de/a/blockchain-im-einsatz,3316539,2), the resulting damage can be estimated at round about six billion euros.
+The 'use case' of the project aims at making selling of private-owned cars more transparent. As of now it often happens that the buyer gets fooled by the seller because of conscious changes to the mileage status. According to a report in the [Computerwoche](http://www.computerwoche.de/a/blockchain-im-einsatz,3316539,2), the resulting damage can be estimated at round about six billion euros.
 
-
-## 1.2 Lösungsvorschlag
+## 1.2 Proposed Solution
 Deshalb haben wir uns überlegt, die KM Stände der Autos in einer Blockchain abzuspeichern, sodass zu jederzeit nachvollzogen werden kann wie der aktuelle KM-Stand aussieht. Somit wäre es unmöglich die KM-Stände im Nachhinein noch zu verändern. Angedacht ist, dass wir uns bestimme Orte überlegen, an denen alle 30 Tage der KM-Stand übertragen wird. Hier würden zum Beispiel Tankstellen, Werkstätten oder auch das eigene zu Hause dienen. Wichtig ist nur, dass es dort WLAN gibt. Sobald das Auto in die Reichweite des Routers/Hotspots gelangt, würde der aktuelle KM-Stand ausgelesen und übertragen werden. Hier würde dann mit Hilfe der _smart contract_ Technologie der übertragene KM-Stand verifiziert werden. Dies funktioniert so, dass überprüft werden würde, ob der übertragene KM-Stand höher als der zuletzt gespeicherte KM-Stand ist. Sofern dies der Fall ist, würde ein neuer Block generiert werden und zur Blockchain hinzugefügt werden. Dieses würde sich jedes Mal wiederholen, sobald ein Auto in die Reichweite eines Empfängers kommt. Sobald dann der Tag gekommen ist an dem das Auto verkauft werden soll, könnte der Käufer den KM-Stand ablesen und sicher sein, dass es auch der richtige ist. Somit würde der Privatverkauf von Autos eine vorher nie dagewesene Sicherheit und Transparenz bekommen.
 
 ## 1.3 Implementierung
