@@ -13,3 +13,5 @@ Text Text Text (Was ist Bitcoin?)
 **Car2Go:** Für den Prozess wie sich die Autotür für den Fahrer öffnet oder für die Pay-as-you-Drive Methode. <br>
 
 * Blockchain, Industrie 4.0 und IoT: [faizod.com] (http://faizod.com/blockchain-industrie-4-0-und-das-internet-der-dinge/)
+
+**Hier bitte auch meine Nachrichten in den Whatsapp Gruppen beachten!!**
