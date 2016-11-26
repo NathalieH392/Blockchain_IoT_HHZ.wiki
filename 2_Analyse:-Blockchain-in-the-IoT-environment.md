@@ -1,4 +1,4 @@
-# Anwendungsmöglichkeiten der Blockchain Technologie
+# Applications of Blockchain technology
 
 ## 1. Bitcoin
 Text Text Text (Was ist Bitcoin?)
