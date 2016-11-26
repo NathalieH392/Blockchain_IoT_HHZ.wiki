@@ -26,7 +26,7 @@
 ### Kimia Faghihi:
 - Introduction to Internet of Things, Blockchain technology, Smart Contracts and IBM Bluemix
 - Support in analysis: Blockchain in the IoT environment (Definition of Bitcoins, Applications of Blockchain technology, etc.), Lead Raphael Schlosser
-- Dokumentation der Entwurf- und Entwicklungsprozess in GitHub: Aufgabenstellung, Struktur und Nachvollziehbarkeit: Vorgehen in Bild und Text
+- Documentation of the design and development process in GitHub: Tasks, structure and traceability: Procedure in picture and text
 
 ### Nathalie Hasreiter: 
 - Schnittstellenkommunikation zwischen Team Business & Team Entwicklung (Sven Sommer)
