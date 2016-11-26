@@ -1,16 +1,18 @@
-# 1.1 Blockchain Technologie
+# 1.1 Blockchain Technology
 
-Blockchain ist eine dezentralisierte und replizierte Datenbank mit einer erweiterbaren Liste von Datensätzen welche auf verschiedene Computer verteilt ist. Sämtliche Datenbanken in der Kette haben eine vollständige Kopie der Blockchain. Mit Hilfe des sogenannten Proof-of-work-Verfahren werden neugenerierte Transaktionen in einem neuen Block integriert und anschließend an die Blockchain angehängt. In jedem Block befinden sich die gesammelten Transaktionen, den Hash-Wert bzw. die Prüfsumme des Vorgängerblocks, einen Zeitstempel und eine zufällig gewählte Zeichenkette (Nonce). Dabei sind nachträgliche Änderungen von Blöcken ausgeschlossen. Durch die große Menge an Rechenkapazität der vernetzten Computer, besteht eine hohe Datensicherheit vor Hackerangriffen in der Blockchain. Manipulationen der Blockchain sind nicht möglich, da bei einer nachträglichen Veränderung der Transaktionen, der Proof-of-work wieder erbracht werden müsste und die Bockchain-Teilnehmer die nachträglich geänderte Blockchain akzeptieren müssten. Letztlich stellt Blockchain ein Journal der Buchführung dar.
+Blockchain is a decentralized and replicated database with an extensible list of records spread across different computers. All databases in the chain have a complete copy of the blockchain. With the help of the so-called proof-of-work method, newly-generated transactions are integrated into a new block and then appended to the blockchain. Each block contains the collected transactions, the hash value or the checksum of the predecessor block, a time stamp and a randomly selected string (nonce). Subsequent changes to blocks are excluded. Due to the large amount of computing capacity of the networked computers, there is high data security against hacker attacks in the blockchain. Manipulations of the blockchain are not possible, since a later change of the transactions, the proof-of-work would have to be restored and the Bockchain participants would have to accept the later modified blockchain. Finally, Blockchain presents a journal of accountancy.
 
-**Quellen:**<br>
+**Sources:**<br>
 https://www2.deloitte.com/content/dam/Deloitte/de/Documents/Innovation/Vorstellung%20der%20Blockchain-Technologie.pdf <br>
 https://www.retarus.com/blog/de/was-ist-blockchain-und-was-ist-so-spannend-an-blockchain/
 
+
 # 1.2 Smart Contracts
 
-Smart Contracts sind Transaktionsprotokolle, mit derer Hilfe die Autonomie von Software und von Softwarebetriebene Hardware für die Überprüfung und Durchführung von Vertragsverhandlungen und die automatisierte Unterstützung bei Vertragsausführungen ermöglicht wird. Smart Contracts haben in der Regel eine Benutzerschnittstelle über welche die Logik vertraglicher Regelungen technisch dargestellt werden können. Somit können viele Arten von Vertragsklauseln automatisiert ausgeführt bzw. durchsetzt werden. Dabei entstehen Möglichkeiten wie, dass Menschen ohne Einflüsse von menschlichem Wirken mit Maschinen bzw. Objekten interagieren können. Diese Interaktionen erfolgen mit der Hilfe von Protokollen, welche das Programm auf festgelegte Abfragen seitens eines Menschen anwenden kann, wie zum Beispiel die Buchung eines Hotelzimmers.
+Smart Contracts are transaction logs which enable that software and software-driven hardware to be autonomic for the verification and execution of contract negotiations and the automated support of contract execution. Smart Contracts usually have a user interface, which can be used to display the logic of contractual regulations. In this way it is possible, that many types of contract clauses can be automated or enforced. This creates possibilities such that people can interact with machines or objects without influences of human activity. These interactions occur with the help of protocols, which the program can apply to fixed queries on the part of a person, such as booking a hotel room.
 
-**Quelle:** <br>
+**Sources:** <br>
 https://www.datenschutzbeauftragter-info.de/smart-contracts-vertragsabwicklung-durch-computer/
+
 
 # 1.3 IBM Bluemix
