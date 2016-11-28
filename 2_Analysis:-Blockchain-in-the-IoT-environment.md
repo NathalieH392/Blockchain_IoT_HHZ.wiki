@@ -8,6 +8,9 @@ https://bitcoin.org/de/
 <br><br>
 
 ## 2. General applications of Blockchain technology
+Text Text Text
+<br><br>
+**Sources:**<br>
 [FAZ.net] (http://www.faz.net/aktuell/finanzen/meine-finanzen/sparen-und-geld-anlegen/die-vielen-anwendungsmoeglichkeiten-von-blockchain-14389557.html)
 <br><br>
 
