@@ -1,7 +1,10 @@
 # Applications of Blockchain technology
 
 ## 1. Bitcoin
-Text Text Text (Was ist Bitcoin?)
+Bitcoin is a decentralized payment system that can be used all over the world and the name of a digital money unit. Transactions are handled by an aggregation of computers over the Internet using a special peer-to-peer application so that, unlike traditional banking, no central processing point is needed. Proof of ownership of Bitcoin can be stored in a personal digital wallet. The conversion rate of Bitcoin into other means of payment is determined by supply and demand. With the help of cryptographic techniques, it is ensured that transactions with bitcoins cannot be issued more than once by the individual transactions and the money units. Therefore, bitcoin is also referred as crypto currency, although the term currency is usually denominated by states.
+
+Source:
+https://bitcoin.org/de/
 
 ## 2. General applications of Blockchain technology
 [FAZ.net] (http://www.faz.net/aktuell/finanzen/meine-finanzen/sparen-und-geld-anlegen/die-vielen-anwendungsmoeglichkeiten-von-blockchain-14389557.html)
