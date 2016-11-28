@@ -5,11 +5,11 @@ Bitcoin is a decentralized payment system that can be used all over the world an
 <br><br>
 **Sources:**<br>
 https://bitcoin.org/de/
-<br><br><br>
+<br><br>
 
 ## 2. General applications of Blockchain technology
 [FAZ.net] (http://www.faz.net/aktuell/finanzen/meine-finanzen/sparen-und-geld-anlegen/die-vielen-anwendungsmoeglichkeiten-von-blockchain-14389557.html)
-<br><br><br>
+<br><br>
 
 ## 3. Use of Blockchain technology in the IoT environment
 [Slock.it - YouTube] (https://www.youtube.com/watch?v=qzaNr_Rp2Hs) <br>
