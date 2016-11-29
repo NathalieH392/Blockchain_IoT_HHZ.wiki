@@ -9,7 +9,7 @@
  - Traceability: Procedure in picture and text
  - Link to the contents of the lecture, ie design principles, classification in IoT architectures, business-relevant contribution according to E. Fleisch
  - Use of the tools for describing the application, e.g. Canvas models, BPM, etc.
-- Prototype implementation of the MVP with Bluemix
+- Prototypical implementation of the MVP in Bluemix
 
 3 Presentation: short slide set, demo, link to the repository
 
