@@ -1,7 +1,7 @@
-# 1. Aufgabenstellung der Projektarbeit
-1 Einarbeitung:
-- Definition Blockchain (BC) Technologie und Smart Contracts
-- Analyse von Einsatz- / Anwendungsmöglichkeiten von BC für IoT
+# 1. Tasks of the project
+1 Initiation:
+- Definition of Blockchain (BC) Technologie and Smart Contracts
+- Analysis of possibilities for application and use of BC for IoT
 
 2 Eine Blockchain basierte IoT Anwendung prototypisch mit IBM Bluemix implementieren:
 - Entwurf eines MVP
@@ -13,7 +13,7 @@
 
 3 Präsentation: kurzer Foliensatz, Demo, Link zum Repository
 
-# 2. Verantwortlichkeiten in den Teams
+# 2. Responsibilities in the teams
 
 ## 2.1 Team Business
 (Schnittstelle: Nathalie Hasreiter)
@@ -39,7 +39,7 @@
 -
 
 
-## 2.2 Team Entwicklung
+## 2.2 Team Development
 (Schnittstelle: Sven Sommer)
 
 ### Christopher Bernsdorf:
