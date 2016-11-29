@@ -3,15 +3,15 @@
 - Definition of Blockchain (BC) Technologie and Smart Contracts
 - Analysis of possibilities for application and use of BC for IoT
 
-2 Eine Blockchain basierte IoT Anwendung prototypisch mit IBM Bluemix implementieren:
-- Entwurf eines MVP
-- Dokumentation der Entwurf- und Entwicklungsprozess:
- - Nachvollziehbbarkeit: Vorgehen in Bild und Text
- - Verbindung zu den Inhalten der Vorlesung, d.h. Entwurfsprinzipien, Einordnung in IoT Architekturen, geschäftsrelevanter Beitrag nach E. Fleisch
- - Einsatz von Werkzeuge zur Beschreibung der Anwendung, z.B. Canvas Modelle, BPM, u.a.
-- Prototypische Implementierung des MVP mit Bluemix
+2 A Blockchain based IoT application to implement prototypically with IBM Bluemix:
+- Design of a MVP
+- Documentation of the design and development process:
+ - Traceability: Procedure in picture and text
+ - Link to the contents of the lecture, ie design principles, classification in IoT architectures, business-relevant contribution according to E. Fleisch
+ - Use of the tools for describing the application, e.g. Canvas models, BPM, etc.
+- Prototype implementation of the MVP with Bluemix
 
-3 Präsentation: kurzer Foliensatz, Demo, Link zum Repository
+3 Presentation: short slide set, demo, link to the repository
 
 # 2. Responsibilities in the teams
 
