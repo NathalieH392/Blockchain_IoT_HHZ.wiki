@@ -16,7 +16,7 @@ https://www2.deloitte.com/content/dam/Deloitte/de/Documents/Innovation/Vorstellu
 https://www.retarus.com/blog/de/was-ist-blockchain-und-was-ist-so-spannend-an-blockchain/
 <br><br><br>
 
-<iframe src="https://embed.ted.com/talks/bettina_warburg_how_the_blockchain_will_radically_transform_the_economy" width="640" height="360" frameborder="0" scrolling="no" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+Great Video about Blockchain: https://www.ted.com/talks/bettina_warburg_how_the_blockchain_will_radically_transform_the_economy?utm_source=tedcomshare&utm_medium=referral&utm_campaign=tedspread
 
 # 1.3 Smart Contracts
 
