@@ -22,4 +22,4 @@ Text Text Text
 
 * Blockchain, Industrie 4.0 und IoT: [faizod.com] (http://faizod.com/blockchain-industrie-4-0-und-das-internet-der-dinge/)
 
-**Hier bitte auch meine Nachrichten in den Whatsapp Gruppen beachten!!**
+# Hier nochmal nachlesen!! https://flipboard.com/@flipboard/flip.it%2F9Yy6e4-how-blockchain-can-change-the-future-of/f-41730485fb%2Fventurebeat.com
