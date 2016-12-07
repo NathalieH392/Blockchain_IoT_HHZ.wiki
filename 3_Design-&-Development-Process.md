@@ -2,6 +2,8 @@
 ## 1.1 Background
 The 'use case' of the project aims at making selling of private-owned cars more transparent. As of now it often happens that the buyer gets fooled by the seller because of conscious changes to the mileage status. According to a report in the [Computerwoche](http://www.computerwoche.de/a/blockchain-im-einsatz,3316539,2), the resulting damage can be estimated at round about six billion euros.
 
+More information: https://www.heise.de/newsticker/meldung/Initiative-aus-Niedersachsen-Car-Pass-gegen-Tachoschwindel-3492251.html
+
 ## 1.2 Proposed Solution
 That is why we have considered storing the mileage status of cars in a blockchain so that at any time the current mileage status can be tracked. Thus, it would be impossible to change them afterwards. It is important that we determine certain places where the mileage status is transferred every 30 days. In this case, for example, petrol stations, workshops or even their own home would be fine. The only important thing is that there needs to be WLAN connectivity. As soon as the car reaches the range of the router / hotspot, the current mileage status would be read and transmitted. In this case, the transferred mileage status would be verified with the aid of the _smart_ contract_ technology. This works in such a way that it would be checked whether the transferred mileage number is higher than the last stored mileage number. If so, a new block would be generated and added to the blockchain. This would be repeated each time a car comes into the range of a receiver. If the owner wants to sell the car, the buyer could compare the mileage status using the blockchain technology and be sure everything is correct. Thus, the private sale would be more secure and transparent than ever before.
 
