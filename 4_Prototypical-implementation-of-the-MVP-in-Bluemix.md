@@ -7,7 +7,7 @@ Bild der Node Red Implementierung
 
 http://hhz-steps-app.mybluemix.net/red/#flow/58e28b68.683b0c
 
-# 3. Demo
+# 3. Car Lease Demo der IBM
 Text Text
 
 # 4. to be continued...
