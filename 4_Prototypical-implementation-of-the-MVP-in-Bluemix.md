@@ -3,11 +3,10 @@
 
 # 2. Node Red
 In the first step the node red implementation consists of an input button which in this case lets you either manually or automatically inject data. In this context clicking on this button starts the whole application. The next step is about initializing an object by allocating a specific number of steps (= miles/kilometers) to it.
-`// Array of pseudo random temperatures
+`Array of pseudo random temperatures
 var steps1 = [1587,1724,1881,2000,2105,2321,2411,2222,1908,1301];
 
-
-// Counter to select from array.
+Counter to select from array.
 var counter1 = context.get('counter1')||0;
 counter1 = counter1+1;
 if(counter1 > 9) counter1 = 0;
