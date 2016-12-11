@@ -50,7 +50,7 @@ The Value Proposition Canvas indeed develops out of the Lean Canvas. It focuses 
 ![](https://i.imgsafe.org/74a4551d99.jpg)
 Source: http://www.expressiveproductdesign.com/value-proposition-canvas/
 
-# 4. Entwurfsprinzipien
+# 4. Design Principles
 **Design Patterns for an Internet of Things**
 
 *"Design Patterns are reusable solutions to common problems"*:
@@ -66,7 +66,7 @@ IoT presents design problems in many areas and at many levels in the system. The
 
 [Car Scenario] (http://www.vamsitalkstech.com/?cat=2)
 
-# 5. Einordnung in IoT Architekturen
+# 5. IoT Architecture Classification
 ![](http://blog.cobia.net/cobiacomm/wp-content/uploads/2014/05/iot-refarch.png)
 [Quelle](http://wso2.com/whitepapers/a-reference-architecture-for-the-internet-of-things/)
 
