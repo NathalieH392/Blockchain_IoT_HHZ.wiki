@@ -56,11 +56,10 @@ Source: http://www.expressiveproductdesign.com/value-proposition-canvas/
 *"Design Patterns are reusable solutions to common problems"*:
 Design Patterns provide well known ways to solve design problems commonly encountered in a particular discipline or problem domain. As an example, three different design patterns to handle traffic flow at a road intersection are stop signs, traffic lights, and roundabout. Each have advantages and disadvantages specific to particular traffic patterns and other contextual factors.
 
-IoT presents design problems in many areas and at many levels in the system. There are many diverse use cases, with different resource constraints, and with many standards, products, and technologies available. How do we determine which are appropriate, what the specific advantages and disadvantages are without a context from which to evaluate their use?
-
-[Source](http://iot-datamodels.blogspot.de/2014/05/design-patterns-for-internet-of-things.html)
+IoT presents design problems in many areas and at many levels in the system. There are many diverse use cases, with different resource constraints, and with many standards, products, and technologies available. How do we determine which are appropriate, what the specific advantages and disadvantages are without a context from which to evaluate their use? ([Source](http://iot-datamodels.blogspot.de/2014/05/design-patterns-for-internet-of-things.html))
 
 **Design Principles for Blockchain based Applications**
+
 [Bitcoin] (https://www.linkedin.com/pulse/block-chain-series-part-2-bitcoin-design-principles-dieter-halfar)
 
 [Car Scenario] (http://www.vamsitalkstech.com/?cat=2)
