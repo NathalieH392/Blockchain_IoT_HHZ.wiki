@@ -62,6 +62,8 @@ IoT presents design problems in many areas and at many levels in the system. The
 
 [Design principles for another Blockchain based application: Bitcoin] (https://www.linkedin.com/pulse/block-chain-series-part-2-bitcoin-design-principles-dieter-halfar)
 
+[Design principles for Blockchain application: car scenario] (http://www.vamsitalkstech.com/?cat=2)
+
 # 5. Einordnung in IoT Architekturen
 ![](http://blog.cobia.net/cobiacomm/wp-content/uploads/2014/05/iot-refarch.png)
 [Quelle](http://wso2.com/whitepapers/a-reference-architecture-for-the-internet-of-things/)
