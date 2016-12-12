@@ -1,9 +1,9 @@
 # Tasks of the project "MileChain"
-1. Initiation
+1 Initiation
 - Definition of Blockchain (BC) Technologie and Smart Contracts
 - Analysis of possibilities for application and use of BC for IoT
 
-2.  A Blockchain based IoT application to implement prototypically with IBM Bluemix:
+2  A Blockchain based IoT application to implement prototypically with IBM Bluemix:
 - Design of a MVP
 - Documentation of the design and development process:
  - Traceability: Procedure in picture and text
