@@ -91,4 +91,4 @@ The explanation of the above shown IoT Architecture can be found in the followin
 ![](https://picload.org/image/raooapcd/architecture_tabelle.png)
 
 # 6. Business relevant Value (according to E. Fleisch)
-![](Blockchain_IoT_HHZ/IoT Value Drivers (Fleisch)_MileChain.JPG)
+![](https://i.imgsafe.org/eceab8bd57.jpeg)
