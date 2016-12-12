@@ -38,7 +38,7 @@
 ### Raphael Schlosser:
 - Lead for "Subject-oriented BPM" for the two use cases
 
-<br><br>
+<br>
 ## 2.2 Team Development
 (Interface: Sven Sommer)
 
