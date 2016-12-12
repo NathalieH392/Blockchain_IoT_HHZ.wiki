@@ -45,8 +45,8 @@
 
 ### Christopher Bernsdorf:
 - Deciding on prototypical implementation for our Use Case
-- Realization of Google Fit Api and Node Red Application
-- Determination + Explanation of IoT Architecture 
+- Lead of realizing of Google Fit Api and Node Red Application
+- Support in the process of determination + explanation of IoT Architecture 
 
 ### Mate Skako:
 -
@@ -56,5 +56,5 @@
 ### Sven Sommer:
 - Description of overall Use Case
 - Deciding on prototypical implementation for our Use Case
-- Realization of Node Red Application
-- Determination + Explanation of IoT Architecture 
+- Support by realizing of Node Red Application
+- Lead when determining + explaining of IoT Architecture 
