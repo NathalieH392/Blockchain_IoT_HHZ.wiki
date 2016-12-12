@@ -25,9 +25,9 @@
 - Support for "Design Priciples", Lead Nathalie Hasreiter
 
 ### Kimia Faghihi:
-- Introduction to Internet of Things, Blockchain technology, Smart Contracts, and IBM Bluemix
-- Analysis: Blockchain in the IoT environment (Definition of Bitcoins, analysis of general applications of Blockchain technology, and use of Blockchain in the IoT environment)
-- Documentation in GitHub: Tasks, structure and traceability: Procedure in picture and text
+- Lead for Introduction to Internet of Things, Blockchain technology, Smart Contracts, and IBM Bluemix
+- Lead for Analysis: Blockchain in the IoT environment (Definition of Bitcoins, analysis of general applications of Blockchain technology, and use of Blockchain in the IoT environment)
+- Lead for Documentation in GitHub: Tasks, structure and traceability: Procedure in picture and text
 
 ### Nathalie Hasreiter: 
 - Interface Communication between Team Business and Team Development (Sven Sommer)
@@ -36,10 +36,9 @@
 - Lead for Application of Blockchain Characteristics to MileChain Use Case
 
 ### Raphael Schlosser:
-- "Subject-oriented BPM" for the two use cases
+- Lead for "Subject-oriented BPM" for the two use cases
 
 <br><br>
-
 ## 2.2 Team Development
 (Interface: Sven Sommer)
 
