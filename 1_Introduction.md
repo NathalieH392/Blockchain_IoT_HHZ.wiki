@@ -22,7 +22,7 @@ To better understand Blockchain, watch the following Video:
 
 Smart Contracts are transaction logs which enable that software and software-driven hardware to be autonomic for the verification and execution of contract negotiations and the automated support of contract execution. Smart Contracts usually have a user interface, which can be used to display the logic of contractual regulations. In this way it is possible, that many types of contract clauses can be automated or enforced. This creates possibilities such that people can interact with machines or objects without influences of human activity. These interactions occur with the help of protocols, which the program can apply to fixed queries on the part of a person, such as booking a hotel room.
 <br><br>
-**Source:** [Datenschutzbeauftragter-info] (https://www.datenschutzbeauftragter-info.de/smart-contracts-vertragsabwicklung-durch-computer/)
+**Source:** [PwC] (http://www.pwc.com/us/en/technology-forecast/blockchain.html), [Datenschutzbeauftragter-info] (https://www.datenschutzbeauftragter-info.de/smart-contracts-vertragsabwicklung-durch-computer/)
 <br><br><br>
 
 # 1.4 IBM Bluemix
