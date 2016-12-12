@@ -9,6 +9,7 @@ That is why we have considered storing the mileage status of cars in a blockchai
 
 ##1.3 Application of Blockchain Characteristics to MileChain Use Case
 ![](https://i.imgsafe.org/ec60921fb2.jpeg)
+Source: [Blockchain Technology](https://github.com/NathalieH392/Blockchain_IoT_HHZ/wiki/1_Introduction#12-blockchain-technology)
 
 # 2. Beschreibung der Anwendung
 ## 2.1 Canvas Modelle
