@@ -31,10 +31,10 @@ https://www.wired.de/collection/business/die-blockchain-im-alltag-vier-beispiele
 <br><br>
 
 ## 3. Use of Blockchain technology in the IoT environment
+**Smart leases**<br>
+Slock.it also develops other applications for blockchain. For example, bicycle locks: Anyone who has the right to unlock a certain wheel is simply deposited in the blockchain. The same can also be done with apartment, office or car doors. If someone is renting a vehicle or a building, this is noted in the blockchain. Behind this is the principle of the Smart Contracts: a contract is no longer only privately concluded between two parties, but is publicly deposited in the blockchain. So it can be easily tracked who is to have access right now, and who does not and this works without a central provider. The blockchain becomes almost a notary, which officially blows every deal. Users can use the blockchain to rent a bicycle to another person without having to do this by a particular app or a single manufacturer. Or two people can handle a business privately, and yet it would be sufficiently documented. Written contracts on paper would be superfluous by such smart contracts.<br>
+[Slock.it - Wired] (https://www.wired.de/collection/business/die-blockchain-im-alltag-vier-beispiele-wie-das-geht)
 [Slock.it - YouTube] (https://www.youtube.com/watch?v=qzaNr_Rp2Hs) <br>
-*IoT and Blockchain Used for Security, Identity, Coordination and Privacy* <br>
-**AirBnB:** Die Haustür Öffnen ohne dritte Partei über den Smartphone als Device mit Wifi, mobiles Internet, Bluetooth, etc. und ein Chip der in die Tür eingebettet ist und Blockchain als die dahinter liegende Technologie für den Security-Aspekt. <br>
-**Car2Go:** Für den Prozess wie sich die Autotür für den Fahrer öffnet oder für die Pay-as-you-Drive Methode. <br>
 
 * Blockchain, Industrie 4.0 und IoT: [faizod.com] (http://faizod.com/blockchain-industrie-4-0-und-das-internet-der-dinge/)
 
