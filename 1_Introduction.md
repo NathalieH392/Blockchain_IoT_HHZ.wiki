@@ -14,7 +14,7 @@ Blockchain is a decentralized and replicated database with an extensible list of
 **Sources:**<br>
 https://www2.deloitte.com/content/dam/Deloitte/de/Documents/Innovation/Vorstellung%20der%20Blockchain-Technologie.pdf <br>
 https://www.retarus.com/blog/de/was-ist-blockchain-und-was-ist-so-spannend-an-blockchain/
-<br>
+<br><br>
 To better understand Blockchain, watch the following Video..
 [What is Blockchain?](https://www.ted.com/talks/bettina_warburg_how_the_blockchain_will_radically_transform_the_economy?utm_source=tedcomshare&utm_medium=referral&utm_campaign=tedspread)
 <br><br><br>
