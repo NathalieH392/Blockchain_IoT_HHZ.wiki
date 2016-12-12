@@ -42,7 +42,7 @@ As a first step, the product vision board is built to define the vision. The vis
 ![](https://i.imgsafe.org/ea468ac1aa.jpg)
 
 **Lean Canvas Model**
-The Lean Canvas Model takes the reader from the actual problem of the user to the solution with its key metrics and the USP, which is in the center of the whole framework. The unfair advantage is a component, which cannot be copied quickly. Furthermore, channels and segments are define for Marketing activities. Costs and revenue streams are listed below.
+The Lean Canvas Model takes the reader from the actual problem of the user to the solution with its key metrics and the USP, which is in the center of the whole framework. The unfair advantage is a component, which cannot be copied by competitors quickly. Furthermore, channels and segments are defined for marketing activities. Costs and revenue streams are listed below to ensure financial visibility.
 
 ![](https://i.imgsafe.org/ea468471ea.jpg)
 
