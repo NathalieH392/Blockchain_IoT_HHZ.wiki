@@ -35,13 +35,13 @@ When it comes to digital property, somewhere must be committed to whom they belo
 
 ## 3. Use of Blockchain technology in the IoT environment
 **Smart leases**<br>
-Slock.it also develops other applications for blockchain. For example, bicycle locks: Anyone who has the right to unlock a certain wheel is simply deposited in the blockchain. The same can also be done with apartment, office or car doors. If someone is renting a vehicle or a building, this is noted in the blockchain. Behind this is the principle of the Smart Contracts: a contract is no longer only privately concluded between two parties, but is publicly deposited in the blockchain. So it can be easily tracked who is to have access right now, and who does not and this works without a central provider. The blockchain becomes almost a notary, which officially blows every deal. Users can use the blockchain to rent a bicycle to another person without having to do this by a particular app or a single manufacturer. Or two people can handle a business privately, and yet it would be sufficiently documented. Written contracts on paper would be superfluous by such smart contracts.<br><br>
+Slock.it also develops other applications for blockchain. For example, bicycle locks: Anyone who has the right to unlock a certain wheel is simply deposited in the blockchain. The same can also be done with apartment, office or car doors. If someone is renting a vehicle or a building, this is noted in the blockchain. Behind this is the principle of the Smart Contracts: a contract is no longer only privately concluded between two parties, but is publicly deposited in the blockchain. So it can be easily tracked who is to have access right now, and who does not and this works without a central provider. The blockchain becomes almost a notary, which officially blows every deal. Users can use the blockchain to rent a bicycle to another person without having to do this by a particular app or a single manufacturer. Or two people can handle a business privately, and yet it would be sufficiently documented. Written contracts on paper would be superfluous by such smart contracts.<br>
 **Source:** [Slock.it - Wired] (https://www.wired.de/collection/business/die-blockchain-im-alltag-vier-beispiele-wie-das-geht), [Slock.it - YouTube] (https://www.youtube.com/watch?v=qzaNr_Rp2Hs) <br>
-<br><br><br>
+<br><br>
 **Blockchain automation** <br>
 The blockchain technology could be used in the future for numerous automation measures. For example, the Australian software company Edgelogic has already presented a concept on how Blockchain technology could act as a bridge between digital payments and the Internet of Things. A possible application area would be Smart Homes. Smart Homes are residential areas in which certain processes can be automated or remote controlled. Blockchain technology could open up new possibilities. For example, if a sensor in the house notices that a water line is damaged, this would trigger a series of instructions. Thus, a digital payment could automatically be made to a craftsman, who immediately comes around and solves the problem. A damage could be remedied before the home owner even remembers this at all. <br>
 **Source:** [Edgelogic - Zweiblog] (http://www.zweiblog.com/2016/06/7-aufregende-anwendungen-der-blockchain-technologie/)
-<br><br><br>
+<br><br>
 
 
 
