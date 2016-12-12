@@ -108,19 +108,6 @@ In order to visualize our solution and to test the user value of our blockchain 
 
 We used [Axure](https://www.axure.com/) to create our prototype. Axure is a wireframing, prototyping, documentation and specification software tool.
 
-For our test case we have assumed, that the solution is already developed and implemented as a widget at partner websites, like [autoscout24.de](https://www.autoscout24.de/).
-
-![](https://picload.org/image/raoolcig/autoscoutwidgetimplementation.png)
-
-The widget then links to our own MileChain website, where the user can prove the validation of its car mileage. 
-
-In general the design is kept simply and can be expanded later, based on user research and with new features. 
-
-As soon as the user want to see the mileage history, he needs to provide the vehicle identification number. We have chosen the vehicle identification number, because in most cases it is a non-public ID, which only selected persons possess (e.g. the car owner).
-To test the mileage, the potential buyer needs to get the ID from the current car owner. 
-
-When the proof was successful, the user gets access to an overview as well as all entries, which has been written into the blockchain. Otherwise the access will be denied. 
-
 **Case 1: Successful vehicle identification number proof**
 
 [Prototype_Successful](http://z9e7gn.axshare.com/success_autoscout24.html)
@@ -128,3 +115,25 @@ When the proof was successful, the user gets access to an overview as well as al
 **Case 2: Failed vehicle identification number proof**
 
 [Prototype_Failed](http://z9e7gn.axshare.com/fail_autoscout24.html)
+
+For our test case we have assumed, that the solution is already developed and implemented as a widget at partner websites, like [autoscout24.de](https://www.autoscout24.de/).
+
+![](https://picload.org/image/raoolcig/autoscoutwidgetimplementation.png)
+
+The widget then links to our own MileChain website, where the user can prove the validation of its car mileage. 
+In general the design is kept simply and can be expanded later, based on user research and with new features. 
+
+![](https://picload.org/image/raooliog/landingpage.png)
+
+As soon as the user want to see the mileage history, he needs to provide the vehicle identification number. We have chosen the vehicle identification number, because in most cases it is a non-public ID, which only selected persons possess (e.g. the car owner).
+To test the mileage, the potential buyer needs to get the ID from the current car owner. 
+
+![](https://picload.org/image/raooliii/finabfrage.png)
+
+When the proof was successful, the user gets access to an overview as well as all entries, which has been written into the blockchain. Otherwise the access will be denied. 
+
+![](https://picload.org/image/raoolipi/ubersicht.png)
+
+![](https://picload.org/image/raooliwo/einzelsicht.png)
+
+
