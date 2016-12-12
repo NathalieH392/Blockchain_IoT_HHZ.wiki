@@ -32,7 +32,7 @@
 - Interface Communication between Team Business and Team Development (Sven Sommer)
 - Lead for "Design Principles"
 - Lead for Business relevant Value (according to E. Fleisch)
-- Support for
+- Lead for Application of Blockchain Characteristics to MileChain Use Case
 
 ### Raphael Schlosser:
 -
