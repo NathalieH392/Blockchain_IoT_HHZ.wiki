@@ -89,7 +89,5 @@ The explanation of the above shown IoT Architecture can be found in the followin
 ![](https://picload.org/image/raooapcd/architecture_tabelle.png)
 
 # 6. Business relevant Value
-(according to E. Fleisch)<br><br>
+(according to E. Fleisch: [What is the Internet of Things? An Economic Perspective](https://www.researchgate.net/publication/46016701_What_is_the_Internet_of_Things_An_Economic_Perspective))<br><br>
 ![](https://i.imgsafe.org/eceab8bd57.jpeg)
-<br><br>
-(Source: [What is the Internet of Things? An Economic Perspective](https://www.researchgate.net/publication/46016701_What_is_the_Internet_of_Things_An_Economic_Perspective))
