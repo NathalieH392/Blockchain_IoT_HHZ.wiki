@@ -16,6 +16,11 @@ Source: [Blockchain Technology](https://github.com/NathalieH392/Blockchain_IoT_H
 Picture/Text
 
 ## 2.2 S-BPM
+
+![](https://i.imgsafe.org/ecd5a58cc5.jpg)
+
+![](https://i.imgsafe.org/ecd5af22c6.jpg)
+
 Ich würde hier wieder S-BPM nehmen, so wie in dem Modul IT Management. Hier eine kleine Beschreibung:
 Ein Bei­spiel für eine Me­tho­dik: S-BPM
 
