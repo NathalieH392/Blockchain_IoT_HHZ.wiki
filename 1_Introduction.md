@@ -18,7 +18,6 @@ https://www.retarus.com/blog/de/was-ist-blockchain-und-was-ist-so-spannend-an-bl
 To better understand Blockchain, watch the following Video..
 [What is Blockchain?](https://www.ted.com/talks/bettina_warburg_how_the_blockchain_will_radically_transform_the_economy?utm_source=tedcomshare&utm_medium=referral&utm_campaign=tedspread)
 <br><br><br>
-
 **The Key Characteristics of Blockchain in a Nutshell**
 Transactions, Blocks, Distribution & Decentralization, Mining, Proof of Work, Reward, Confirmation
 
