@@ -19,6 +19,9 @@ To better understand Blockchain, watch the following Video..
 [What is Blockchain?](https://www.ted.com/talks/bettina_warburg_how_the_blockchain_will_radically_transform_the_economy?utm_source=tedcomshare&utm_medium=referral&utm_campaign=tedspread)
 <br><br><br>
 
+**The Key Characteristics of Blockchain in a Nutshell**
+Transactions, Blocks, Distribution & Decentralization, Mining, Proof of Work, Reward, Confirmation
+
 # 1.3 Smart Contracts
 
 Smart Contracts are transaction logs which enable that software and software-driven hardware to be autonomic for the verification and execution of contract negotiations and the automated support of contract execution. Smart Contracts usually have a user interface, which can be used to display the logic of contractual regulations. In this way it is possible, that many types of contract clauses can be automated or enforced. This creates possibilities such that people can interact with machines or objects without influences of human activity. These interactions occur with the help of protocols, which the program can apply to fixed queries on the part of a person, such as booking a hotel room.
