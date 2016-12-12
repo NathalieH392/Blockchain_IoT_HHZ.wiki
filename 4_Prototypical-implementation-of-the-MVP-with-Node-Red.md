@@ -17,32 +17,35 @@ Before accessing the fitness data you have to do several steps.
 
 Now the steps could be requested (POST request) with the following syntax:
 
-1. URL: https://www.googleapis.com/fitness/v1/users/me/dataset:aggregate;
+1. URL: 
+_https://www.googleapis.com/fitness/v1/users/me/dataset:aggregate;_
 
 // Accessing the right API
 
 2. Authentication:
- headers: {
-    "Host": "www.googleapis.com",
-    "Authorization": "Bearer ya29.Ci-xA0nN4ft2cMB21KhC3wv6jW46JBaomD3x12RrwlaJQBR8ZFPKIJtdVW8xR1b46w",
-    "Content-type": "application/json"
-  };
+
+ _headers: {_
+    _"Host": "www.googleapis.com",_
+    _"Authorization": "Bearer ya29.Ci-xA0nN4ft2cMB21KhC3wv6jW46JBaomD3x12RrwlaJQBR8ZFPKIJtdVW8xR1b46w",_
+    _"Content-type": "application/json"_
+  _};_
   
 // The Authorization Bearer (starting with ya29.) has to be changed every 3600 seconds. 
 
 3. POST request:
-{"aggregateBy": [{
-    "dataTypeName": "com.google.step_count.delta",
-    "dataSourceId": "derived:com.google.step_count.delta:com.google.android.gms:estimated_steps"
-  }],
-  "bucketByTime": { "durationMillis": 86400000 },
-  "startTimeMillis": 1475272800000,  
-  "endTimeMillis": 1476914400000 };
+
+_{"aggregateBy": [{_
+    _"dataTypeName": "com.google.step_count.delta",_
+    _"dataSourceId": "derived:com.google.step_count.delta:com.google.android.gms:estimated_steps"_
+  _}],_
+  _"bucketByTime": { "durationMillis": 86400000 },_
+  _"startTimeMillis": 1475272800000,  _
+  _"endTimeMillis": 1476914400000 };_
   
 //  Start and end time in milli seconds
   
 4. Output:
-console.log(response.bucket[0].dataset[0].point[0].value[0].intVal);
+_console.log(response.bucket[0].dataset[0].point[0].value[0].intVal);_
 
 // This will provide the value of the first step count in the array.
 
