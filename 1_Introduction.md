@@ -9,15 +9,13 @@ Internet of Things is driven by a combination of sensors & actuators, connectivi
 
 Blockchain is a decentralized and replicated database with an extensible list of records spread across different computers. All databases in the chain have a complete copy of the blockchain. With the help of the so-called proof-of-work method, newly-generated transactions are integrated into a new block and then appended to the blockchain. Each block contains the collected transactions, the hash value or the checksum of the predecessor block, a time stamp and a randomly selected string (nonce). The majority of participants in the network or community must check and confirm that the new block may be added. Subsequent changes to blocks are excluded. Due to the large amount of computing capacity of the networked computers, there is high data security against hacker attacks in the blockchain. Manipulations of the blockchain are not possible, since a later change of the transactions, the proof-of-work would have to be restored and the Bockchain participants would have to accept the later modified blockchain. Finally, Blockchain presents a journal of accountancy.
 <br><br>
-**Sources:**<br>
-https://www2.deloitte.com/content/dam/Deloitte/de/Documents/Innovation/Vorstellung%20der%20Blockchain-Technologie.pdf <br>
-https://www.retarus.com/blog/de/was-ist-blockchain-und-was-ist-so-spannend-an-blockchain/
-<br><br>
 To better understand Blockchain, watch the following Video..
 [What is Blockchain?](https://www.ted.com/talks/bettina_warburg_how_the_blockchain_will_radically_transform_the_economy?utm_source=tedcomshare&utm_medium=referral&utm_campaign=tedspread)
-
+<br><br>
 **The Key Characteristics of Blockchain in a Nutshell:**<br>
 Transactions, Blocks, Distribution & Decentralization, Mining, Proof of Work, Reward, Confirmation
+<br><br>
+**Sources:** [Deloitte] (https://www2.deloitte.com/content/dam/Deloitte/de/Documents/Innovation/Vorstellung%20der%20Blockchain-Technologie.pdf), [Retarus] (https://www.retarus.com/blog/de/was-ist-blockchain-und-was-ist-so-spannend-an-blockchain/)
 <br><br><br>
 
 # 1.3 Smart Contracts
