@@ -36,9 +36,8 @@
 - Lead for Application of Blockchain Characteristics to MileChain Use Case
 
 ### Raphael Schlosser:
--
--
--
+- "Subject-oriented BPM" for the two use cases
+
 
 
 ## 2.2 Team Development
