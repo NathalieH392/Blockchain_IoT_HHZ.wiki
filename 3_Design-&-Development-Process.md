@@ -71,8 +71,15 @@ In the following, the Design Principles for IoT and Blockchain Applications are 
 (Source: [Selected Design Principles (Page 35)] (http://kfrusrv1.reutlingen-university.de/moodle/pluginfile.php/10316/mod_resource/content/0/05_IoT_Anwendungen.pdf))
 
 **Design Principles for Blockchain based Applications**
+* _Networked Integrity:_ Text<br>
+* _Distributed Power:_ Text<br>
+* _Value as Incentive:_ Text<br>
+* _Security:_ Text<br>
+* _Privacy:_ Text<br>
+* _Rights preserved:_ Text<br>
+* _Inclusion:_ Text<br>
 
-[The 7 Design Principles of a Blockchain Economy:] (https://steemit.com/steemit/@antifragile/the-7-design-principles-of-a-blockchain-economy) Networked Integrity, Distributed Power, Value as Incentive, Security, Privacy, Rights preserved, Inclusion
+(Source: [The 7 Design Principles of a Blockchain Economy:] (https://steemit.com/steemit/@antifragile/the-7-design-principles-of-a-blockchain-economy))
 
 [Bitcoin:] (https://www.linkedin.com/pulse/block-chain-series-part-2-bitcoin-design-principles-dieter-halfar) Authentication of Ownership, Validation of Transaction Data and Sequence, Network Resilience and Fault Tolerance, Incentive to participate, Privacy
 
