@@ -10,15 +10,6 @@ That is why we have considered storing the mileage status of cars in a blockchai
 ##1.3 Application of Blockchain Characteristics to MileChain Use Case
 ![](https://i.imgsafe.org/ec60921fb2.jpeg)
 
-## 1.4 Implementation
-In order to implement the use case, we have considered an alternative and replace the mileage status by the number of steps on a mobile phone. Thus, the steps are read out from the mobile phone and written into a blockchain. In our case, we use the Google Fit API of an Android Smartphone. Afterwards...
-
-- Node Red as an example
-- Blockchain Service on Bluemix
-
-**Hier kommt noch das Bild aus Box rein, dass an den beiden Tagen schön gemalt werden muss**
-
-
 # 2. Beschreibung der Anwendung
 ## 2.1 Canvas Modelle
 Picture/Text
