@@ -51,28 +51,27 @@ console.log(response.bucket[0].dataset[0].point[0].value[0].intVal);
 To start the overall Node Red application, we had to use an _inject input_ with the possibility to click a **start button**. Once the button is clicked, the _GoogleFit function_ is executed and connects to a smartwatch (in our case Sony Smartwatch 3). This smartwatch saves the number of steps walked each day. Within this function, the application asks for the step count from the smartwatch for a given time which we determined. After getting the number of steps, the function saves these into an array. The _http request_ simply illustrates that a **post** function is used in this case.
 
 // POST Request for Accessing the Google fit data (similar to the request in the Google Fit section in this Wiki)
-msg.url= "https://www.googleapis.com/fitness/v1/users/me/dataset:aggregate" ;
+_msg.url= "https://www.googleapis.com/fitness/v1/users/me/dataset:aggregate" ;_
 
-msg.method ="POST" ;
+_msg.method ="POST" ;_
 
-msg.headers = {
-    "Host": "www.googleapis.com",
-    "Authorization": "Bearer ya29.CjCyA4n9rMVDiWpZV2HFZBe4oWG7bggYO4zN4_jqn27KJkyf-rmRNlWANeET0A2hRrU",
-    "Content-type": "application/json"
-         
-     };
+_msg.headers = {_
+    _"Host": "www.googleapis.com",_
+    _"Authorization": "Bearer ya29.CjCyA4n9rMVDiWpZV2HFZBe4oWG7bggYO4zN4_jqn27KJkyf-rmRNlWANeET0A2hRrU",_
+    _"Content-type": "application/json"_
+    _};_
 
 // The Authorization Bearer (starting with ya29.) has to be changed every 3600 seconds. 
      
-msg.payload= {
-  "aggregateBy": [{
-    "dataTypeName": "com.google.step_count.delta",
-    "dataSourceId": "derived:com.google.step_count.delta:com.google.android.gms:estimated_steps"
-  }],
-  "bucketByTime": { "durationMillis": 86400000 },
-  "startTimeMillis": 1475272800000,
-  "endTimeMillis": 1476914400000 };
-     return msg;
+_msg.payload= {_
+  _"aggregateBy": [{_
+    _"dataTypeName": "com.google.step_count.delta",_
+    _"dataSourceId": "derived:com.google.step_count.delta:com.google.android.gms:estimated_steps"_
+  _}],_
+  _"bucketByTime": { "durationMillis": 86400000 },_
+  _"startTimeMillis": 1475272800000,_
+  _"endTimeMillis": 1476914400000 };_
+     _return msg;_
 
 //  Start and end time in milli seconds
 
@@ -80,12 +79,12 @@ The next step _- device payload -_  is about getting the number of steps from th
 
 // Loading all steps into the stepcountarray
 
-var stepCountArray = [];
-for(var i = 0; i < msg.payload.bucket.length; i++){
-  stepCountArray.push(msg.payload.bucket[i].dataset[0].point[0].value[0].intVal);
-}
-msg.payload = stepCountArray;
-return msg;
+_var stepCountArray = [];_
+_for(var i = 0; i < msg.payload.bucket.length; i++){_
+  _stepCountArray.push(msg.payload.bucket[i].dataset[0].point[0].value[0].intVal);_
+_}_
+_msg.payload = stepCountArray;_
+_return msg;_
 
 In the next part it starts with receiving the number of steps from the former step as well as constantly looking at the inbox from our mail account, if the auditor has confirmed the new value of steps we sent him. This auditor acts according to the blockchain idea, because it checks whether the new value submitted is valid or not. At the same time the technology itself decides whether the new submitted value of steps is higher than the previous number. That means we have eventually two authorities that check the new value of steps that were just uploaded. In node red this is both implemented using the _switch_ possibility. In the case of the email part, this function is looking at each new email received and searches if this mail contains the phase "ich stimme zu". If that is true, the output will be: "Konsens erreicht". If not, the number was not approved by the auditor and there is "Kein Konsens erreicht". Same is true for the second part in which the car itself checks if the new value is working. If the number of steps that was just submitted is higher than the previous number, we will receive a notification that the new number "is working". If that is not the case, the answer will be: "this new value is not valid".
 
