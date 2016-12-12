@@ -25,7 +25,7 @@
 
 ### Kimia Faghihi:
 - Introduction to Internet of Things, Blockchain technology, Smart Contracts, and IBM Bluemix
-- Analysis: Blockchain in the IoT environment (Definition of Bitcoins, and Use of Blockchain technology in the IoT environment)
+- Analysis: Blockchain in the IoT environment (Definition of Bitcoins, general applications of Blockchain technology, and Use of Blockchain in the IoT environment)
 - Documentation of the design and development process in GitHub: Tasks, structure and traceability: Procedure in picture and text
 
 ### Nathalie Hasreiter: 
