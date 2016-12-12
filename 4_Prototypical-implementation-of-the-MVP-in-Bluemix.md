@@ -13,7 +13,7 @@ Bild der Node Red Implementierung
 
 
 
-# 3. Car Lease Demo der IBM
+# 3. Car Lease Demo of IBM
 Text Text
 
 # 4. to be continued...
