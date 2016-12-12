@@ -49,12 +49,12 @@
 - Support in the process of determination + explanation of IoT Architecture 
 
 ### Mate Skako:
--
--
--
+- Lead in designing the User Interface of the prototypical implementation
+- Support in the process of determination + explanation of IoT Architecture 
+- Support by realizing the Node Red Application
 
 ### Sven Sommer:
 - Description of overall Use Case
 - Deciding on prototypical implementation for our Use Case
 - Support by realizing of Node Red Application
-- Lead when determining + explaining of IoT Architecture 
+- Lead when determining + explaining the IoT Architecture 
