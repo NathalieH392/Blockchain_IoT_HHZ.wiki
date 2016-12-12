@@ -120,7 +120,9 @@ To test the mileage, the potential buyer needs to get the ID from the current ca
 When the proof was successful, the user gets access to an overview as well as all entries, which has been written into the blockchain. 
 
 **Case 1: Successful vehicle identification number proof**
-[Link to prototype](http://z9e7gn.axshare.com/success_autoscout24.html)
+
+[Prototype](http://z9e7gn.axshare.com/success_autoscout24.html)
 
 **Case 2: Failed vehicle identification number proof**
-[Link to prototype](http://z9e7gn.axshare.com/fail_autoscout24.html)
+
+[Prototype](http://z9e7gn.axshare.com/fail_autoscout24.html)
