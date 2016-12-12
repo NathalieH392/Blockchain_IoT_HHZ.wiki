@@ -2,6 +2,50 @@
 As already said, the topic of this project is saving the mileage status of cars using the Blockchain technology. Since we were not able to test this idea with real cars, we decided to use the step counts from a smartwatch instead. This is because it enabled us to "kind of" simulate our idea and demonstrate a possible scenario of it using the Google Fit API and Node Red. The counting step scenario is basically like the mileage status of cars. We are getting the number of steps per day from a smartwatch and check whether this number of steps is higher than the previous number of steps. However, we are aware of the fact that the number of steps always starts at 0 once a new day begins. Nevertheless, we decided to choose this scenario to demonstrate our idea of making _private car selling more secure and more transparent_ by constantly writing the mileage status in a Blockchain.
 
 # 2. Google Fit API
+The Google Fit API could be accessed on two different ways:
+
+1. Android API
+2. REST API.
+
+We used the REST API (web service) to get the data of a Sony Smartwatch 3. 
+Before accessing the fitness data you have to do several steps.
+
+1. Read the digital fingerprint of the smartphone with Android Studio
+2. Add the smartphone to Google developers (with the digital fingerprint)
+3. Allow the Google fit API to be accessed by web services
+4. Generate a bearer token (oAuth) for authenticate the request of the Google fit data
+
+Now the steps could be requested (POST request) with the following syntax:
+
+1. URL: https://www.googleapis.com/fitness/v1/users/me/dataset:aggregate;
+
+// Accessing the right API
+
+2. Authentication:
+ headers: {
+    "Host": "www.googleapis.com",
+    "Authorization": "Bearer ya29.Ci-xA0nN4ft2cMB21KhC3wv6jW46JBaomD3x12RrwlaJQBR8ZFPKIJtdVW8xR1b46w",
+    "Content-type": "application/json"
+  };
+  
+// The Authorization Bearer (starting with ya29.) has to be changed every 3600 seconds. 
+
+3. POST request:
+{"aggregateBy": [{
+    "dataTypeName": "com.google.step_count.delta",
+    "dataSourceId": "derived:com.google.step_count.delta:com.google.android.gms:estimated_steps"
+  }],
+  "bucketByTime": { "durationMillis": 86400000 },
+  "startTimeMillis": 1475272800000,  
+  "endTimeMillis": 1476914400000 };
+  
+//  Start and end time in milli seconds
+  
+4. Output:
+console.log(response.bucket[0].dataset[0].point[0].value[0].intVal);
+
+// This will provide the value of the first step count in the array.
+
 
 # 3. Node Red Implementation
 To start the overall Node Red application, we had to use an _inject input_ with the possibility to click a **start button**. Once the button is clicked, the _GoogleFit function_ is executed and connects to a smartwatch (in our case Sony Smartwatch 3). This smartwatch saves the number of steps walked each day. Within this function, the application asks for the step count from the smartwatch for a given time which we determined. After getting the number of steps, the function saves these into an array. The _http request_ simply illustrates that a **post** function is used in this case.
