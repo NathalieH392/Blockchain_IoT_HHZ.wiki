@@ -66,7 +66,7 @@ IoT presents design problems in many areas and at many levels in the system. The
 
 [The 7 Design Principles of a Blockchain Economy:] (https://steemit.com/steemit/@antifragile/the-7-design-principles-of-a-blockchain-economy) Networked Integrity, Distributed Power, Value as Incentive, Security, Privacy, Rights preserved, Inclusion
 
-[Bitcoin] (https://www.linkedin.com/pulse/block-chain-series-part-2-bitcoin-design-principles-dieter-halfar)
+[Bitcoin:] (https://www.linkedin.com/pulse/block-chain-series-part-2-bitcoin-design-principles-dieter-halfar) Authentication of Ownership, Validation of Transaction Data and Sequence, Network Resilience and Fault Tolerance, Incentive to participate, Privacy
 
 [Car Scenario] (http://www.vamsitalkstech.com/?cat=2)
 
