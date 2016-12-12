@@ -12,7 +12,7 @@
 - Prototypical implementation of the MVP in Bluemix
 
 3 Presentation: short slide set, demo, link to the repository
-<br><br>
+<br><br><br>
 
 # 2. Responsibilities in the teams
 
