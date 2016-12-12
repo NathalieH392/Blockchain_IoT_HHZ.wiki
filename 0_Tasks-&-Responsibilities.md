@@ -44,9 +44,9 @@
 (Interface: Sven Sommer)
 
 ### Christopher Bernsdorf:
--
--
--
+- Deciding on prototypical implementation for our Use Case
+- Realization of Google Fit Api and Node Red Application
+- Determination + Explanation of IoT Architecture 
 
 ### Mate Skako:
 -
@@ -54,7 +54,7 @@
 -
 
 ### Sven Sommer:
-- Schnittstellenkommunikation zwischen Team Business & Team Entwicklung
-- Einordnung und Beschreibung der Projektidee
-- Lead bei der IoT Referenz Architekturen
-- Implementierung des Use Cases in IBM Bluemix
+- Description of overall Use Case
+- Deciding on prototypical implementation for our Use Case
+- Realization of Node Red Application
+- Determination + Explanation of IoT Architecture 
