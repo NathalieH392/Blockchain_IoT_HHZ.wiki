@@ -19,18 +19,16 @@ Picture/Text
 
 ![](https://i.imgsafe.org/ece3c9d8eb.jpg)
 
+Our first scenario describes a used car purchase online. We have identified five roles who are involved in this.
+The car owner has to register on a webpage (www.milechain.de) and integrates the current mileage stats in a community. The car owner has to pay a monthly use fee on milechain.de. The next step would be that the miner receive a certain date and mileage status to verify the car mileage. 
+If the car owner wants to sell his car, he has to upload his car to Autoscout24. The potential car buyer is looking for a car on the platform and is interested in seeing the verified mileage status of the used car. 
+He send a request to see the verified status (mileage history) and if it is positive the car buyer can contact the car owner. If it is negative the potential car buyer get a notification. 
+
 ![](https://i.imgsafe.org/ecd5af22c6.jpg)
 
-Ich würde hier wieder S-BPM nehmen, so wie in dem Modul IT Management. Hier eine kleine Beschreibung:
-Ein Bei­spiel für eine Me­tho­dik: S-BPM
-
-Sub­jekt­ori­en­tier­tes Busi­ness Pro­cess Ma­nage­ment (S-BPM) ist eine Me­thode, um Ge­schäfts­pro­zesse zu be­schrei­ben und aus­zu­füh­ren. Sie be­rück­sich­tigt den ge­leb­ten Pro­zess in­klu­sive der Kom­mu­ni­ka­tion zwi­schen den Be­tei­lig­ten. S-BPM ver­kürzt so­wohl die Ana­lyse als auch die Ent­wick­lungs- und Im­ple­men­tie­rungs­zeit von Pro­zes­sen, wo­durch sich Kos­ten­vor­teile rea­li­sie­ren las­sen. Ent­schei­dend ist da­bei die Kom­ple­xi­täts­re­duk­tion: Im Ge­gen­satz zur klas­si­schen prä­di­ka­tori­en­tier­ten Pro­zess­mo­del­lie­rung be­grenzt S-BPM die Zahl der Ele­mente auf fünf:
-
-* Fo­kus­sie­rung auf die Be­tei­lig­ten: S-BPM stellt die am Pro­zess be­tei­lig­ten Per­so­nen, Or­ga­ni­sa­ti­ons­ein­hei­ten oder Com­pu­ter in den Mit­tel­punkt des Ge­sche­hens.
-* Ein­fach­heit durch Re­du­zie­rung: Die In­ter­ak­tion zwi­schen den Sub­jek­ten er­folgt durch den Austausch von Nach­rich­ten. Für je­des Sub­jekt wird de­fi­niert, wel­che Funk­tio­nen es aus­füh­ren muss, um die Kom­mu­ni­ka­tion mit den an­de­ren Sub­jek­ten des Pro­zes­ses zu er­mög­li­chen. Da­durch lässt sich die An­zahl der für eine voll­stän­dige und ein­deu­tige Pro­zess­be­schrei­bung er­for­der­li­chen Ele­mente dras­tisch re­du­zie­ren.
-* Top fea­ture bot­tom up: Die Pro­zess­mo­del­lie­rung kann prak­tisch mit der De­fi­ni­tion der Hand­lun­gen ei­nes be­lie­bi­gen Sub­jek­tes be­gin­nen. Durch De­fi­ni­tion wei­te­rer Sub­jekte und der Kom­mu­ni­ka­tion zwi­schen ih­nen kann der Pro­zess stu­fen­weise bot­tom up be­zie­hungs­weise von der Pe­ri­phe­rie zur Zen­trale er­wei­tert wer­den.
-* S-BPM kul­ti­viert: Glo­bale Un­ter­neh­men ste­hen zu­neh­mend vor der Heraus­for­de­rung, in ei­ner grund­sätz­lich ein­heit­li­chen un­ter­neh­mens­wei­ten Pro­zess­ar­chi­tek­tur re­gio­nale und kul­tu­relle Un­ter­schiede zu be­rück­sich­ti­gen. Sol­che Spe­zi­fika kön­nen mit­hilfe der S-BPM-Me­tho­dik ein­fach er­fasst und pro­zes­sual be­schrie­ben wer­den.
-* Em­pa­thie in Pro­zess­de­sign und Ad­ap­tion: Die sub­jekt­ori­en­tierte Pro­zess­sicht ge­stattet je­dem Pro­zess­be­tei­lig­ten, sich nur mit den für ihn re­le­van­ten Schritten zu be­schäf­ti­gen. Diese ein­fa­che Struk­tur mit nur we­ni­gen Ele­men­ten er­laubt es – auch ohne tiefe Kennt­nisse in Pro­zess­de­sign –, den Pro­zess in kur­zer Zeit zu ver­ste­hen und da­mit auch prak­tisch ar­bei­ten zu kön­nen.
+Our second scenario describes an offline used car purchase. The first steps are similar to our online use case. 
+After the car owner has registered on milechain.de and integrated the mileage status. He has to pay a monthly fee. 
+The miner receives money for receiving mileage date regulary. His task is to verify the car mileage status.  If the car owner wants to sell a car and finds a buyer there is the option that the buyer can request via an app the verified mileage stats (history). The blockchain application only checks the mileage history. The car owner approves the request and sends the verified mileage to the car owner if it is verified/true. 
 
 # 3. Entwurf eines MVP
 
