@@ -99,3 +99,5 @@ Illustration of the Node Red Implementation:
 ![](https://picload.org/image/raoaiwda/bildschirmfoto2016-12-12um13.4.png)
 
 Click [here](http://hhz-steps-app.mybluemix.net/red/#flow/58e28b68.683b0c) to open the Node Red Editor!
+
+# 4. Possible User Interface (Prototype)
