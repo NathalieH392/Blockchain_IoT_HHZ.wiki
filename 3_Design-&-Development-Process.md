@@ -87,9 +87,10 @@ In the following, the Design Principles for IoT and Blockchain Appliances are ad
 (Source: [The 7 Design Principles of a Blockchain Economy] (https://steemit.com/steemit/@antifragile/the-7-design-principles-of-a-blockchain-economy))
 
 # 5. IoT Architecture Classification
-![](https://picload.org/image/raooaiai/iotarchitecture.png)
+![](https://picload.org/image/raooapwo/iotarchitecture.png)
 
-
+The explanation of the above shown IoT Architecture can be found in the following table:
+![](https://picload.org/image/raooapcd/architecture_tabelle.png)
 
 # 6. Geschäftsrelevanter Beitrag der Applikation nach E. Fleisch
 Text Text Text
