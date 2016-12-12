@@ -30,8 +30,9 @@
 
 ### Nathalie Hasreiter: 
 - Interface Communication between Team Business and Team Development (Sven Sommer)
-- Lead for "Design Principles", Support Sven Sommer
-- Support for "IoT Architecture Classification", Lead Sven Sommer
+- Lead for "Design Principles"
+- Lead for Business relevant Value (according to E. Fleisch)
+- Support for
 
 ### Raphael Schlosser:
 -
