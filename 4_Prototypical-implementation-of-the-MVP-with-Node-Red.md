@@ -12,6 +12,8 @@ In the next part it starts with receiving the number of steps from the former st
 
 All these information are displayed within the debug frame of the Node Red application.
 
+The source code of this Node Red Implementation can be found [there](https://github.com/NathalieH392/Blockchain_IoT_HHZ/blob/master/NodeRed_DEMO.json).
+
 Illustration of the Node Red Implementation:
 ![](https://picload.org/image/raoaiwda/bildschirmfoto2016-12-12um13.4.png)
 
