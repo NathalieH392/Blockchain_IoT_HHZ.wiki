@@ -19,9 +19,9 @@
 (Interface: Nathalie Hasreiter)
 
 ### Daniel Kranz:
--
--
--
+- Lead for identification & development of the business idea "MileChain" using design thinking tools like the Lean Canvas Model, Value Proposition Canvas & Product Vision Board
+- Support for "Subject-oriented BPM" for the two use cases, Lead Raphael Schlosser 
+- Support for "Design Priciples", Lead Nathalie Hasreiter
 
 ### Kimia Faghihi:
 - Introduction to Internet of Things, Blockchain technology, Smart Contracts, and IBM Bluemix
