@@ -130,10 +130,12 @@ To test the mileage, the potential buyer needs to get the ID from the current ca
 
 ![](https://picload.org/image/raooliii/finabfrage.png)
 
-When the proof was successful, the user gets access to an overview as well as all entries, which has been written into the blockchain. Otherwise the access will be denied. 
+When the proof was successful, the user gets access to an overview as well as all entries, which has been written into the blockchain.
 
 ![](https://picload.org/image/raoolipi/ubersicht.png)
 
 ![](https://picload.org/image/raooliwo/einzelsicht.png)
 
+If the user types in a wrong ID, the access will be denied.
 
+![](https://picload.org/image/raoolpal/bildschirmfoto2016-12-12um18.3.png) 
