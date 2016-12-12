@@ -9,5 +9,6 @@ The following step is about posting the number of steps into the IoT Platform (o
 This little demo demonstrates us how a possible solution could look like. So, if the new value of mileage status is higher than the previous one, the new value will be written down in the Blockchain. If that is not the case, there will be no change to the Blockchain. Instead, the supervisor will be alerted that someone tried to manipulate its mileage status. 
 
 Bild der Node Red Implementierung
+![](https://picload.org/image/raoaiwda/bildschirmfoto2016-12-12um13.4.png)
 
 Click [here](http://hhz-steps-app.mybluemix.net/red/#flow/58e28b68.683b0c) to open the Node Red Editor!
