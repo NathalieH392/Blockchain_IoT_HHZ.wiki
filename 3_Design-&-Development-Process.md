@@ -54,10 +54,13 @@ Source: http://www.expressiveproductdesign.com/value-proposition-canvas/
 
 # 4. Design Principles
 
-**Design Patterns are reusable solutions to common problems**:
+**Design Patterns are reusable solutions to common problems**
+
 Design Patterns provide well known ways to solve design problems commonly encountered in a particular discipline or problem domain. As an example, three different design patterns to handle traffic flow at a road intersection are stop signs, traffic lights, and roundabout. Each have advantages and disadvantages specific to particular traffic patterns and other contextual factors.
 
-IoT presents design problems in many areas and at many levels in the system. There are many diverse use cases, with different resource constraints, and with many standards, products, and technologies available. How do we determine which are appropriate, what the specific advantages and disadvantages are without a context from which to evaluate their use? (Source: [Design Patterns for an Internet Of Things](http://iot-datamodels.blogspot.de/2014/05/design-patterns-for-internet-of-things.html))
+IoT presents design problems in many areas and at many levels in the system. There are many diverse use cases, with different resource constraints, and with many standards, products, and technologies available. How do we determine which are appropriate, what the specific advantages and disadvantages are without a context from which to evaluate their use?
+
+(Source: [Design Patterns for an Internet Of Things](http://iot-datamodels.blogspot.de/2014/05/design-patterns-for-internet-of-things.html))
 <br><br>
 In the following, the Design Principles for IoT and Blockchain Applications are applied to the MileChain Use Case.
 
