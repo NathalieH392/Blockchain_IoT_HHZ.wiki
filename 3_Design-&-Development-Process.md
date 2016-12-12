@@ -91,6 +91,5 @@ The explanation of the above shown IoT Architecture can be found in the followin
 ![](https://picload.org/image/raooapcd/architecture_tabelle.png)
 
 # 6. Business relevant Value
-
-(according to E. Fleisch)
+(according to E. Fleisch)<br><br>
 ![](https://i.imgsafe.org/eceab8bd57.jpeg)
