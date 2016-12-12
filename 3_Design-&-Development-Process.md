@@ -90,5 +90,6 @@ In the following, the Design Principles for IoT and Blockchain Appliances are ad
 The explanation of the above shown IoT Architecture can be found in the following table:
 ![](https://picload.org/image/raooapcd/architecture_tabelle.png)
 
-# 6. Business relevant Value (according to E. Fleisch)
+# 6. Business relevant Value
+(according to E. Fleisch)
 ![](https://i.imgsafe.org/eceab8bd57.jpeg)
