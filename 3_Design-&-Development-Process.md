@@ -66,7 +66,7 @@ For more Design Principles in Blockchain Use Cases see<br>
 * [Design Principles for Bitcoin] (https://www.linkedin.com/pulse/block-chain-series-part-2-bitcoin-design-principles-dieter-halfar)
 * [Design Principles for Connected Car Scenario] (http://www.vamsitalkstech.com/?cat=2)
 
-In the following, the Design Principles for IoT and Blockchain Appliances are adopted to the MileChain Use Case.
+In the following, the Design Principles for IoT and Blockchain Appliances are adopted to the MileChain Use Case. The defined principles are the basis for further development and implementation of the Blockchain appliance.
 
 **Design Principles for IoT Appliances**
 * _Invisibility:_ The Blockchain technology operates "invisibly" in the background, that means the user doesn't use it separately, i.e. in addition to the vehicle (a GUI is only required to access the Blockchain data in order to check its integrity e.g. before a private car purchase).<br>
@@ -76,13 +76,13 @@ In the following, the Design Principles for IoT and Blockchain Appliances are ad
 (Source: [Selected Design Principles (Page 35)] (http://kfrusrv1.reutlingen-university.de/moodle/pluginfile.php/10316/mod_resource/content/0/05_IoT_Anwendungen.pdf))
 
 **Design Principles for Blockchain based Appliances**
-* _Networked Integrity:_ Text<br>
-* _Distributed Power:_ Text<br>
-* _Value as Incentive:_ Text<br>
-* _Security:_ Text<br>
-* _Privacy:_ Text<br>
-* _Rights preserved:_ Text<br>
-* _Inclusion:_ Text<br>
+* _Networked Integrity:_ The Mileage Blockchain is spread out over several community members, i.e. car owners. Therefore it is called "networked". The participants in the Mileage Blockchain economy are incentivized to maintain "integrity", as every interaction is indelibly recorded.<br>
+* _Distributed Power:_ No single car holder or organization has outsized control over the whole Mileage Blockchain or access to an outsized amount of mileage data.<br>
+* _Value as Incentive:_ All stakeholders have aligned incentives. As one participant works for his own selfish interests (i.e. participating in the Blockchain economy for private re-selling of one's used car at a higher value) this benefits the whole (i.e. growing number of users and miners).<br>
+* _Security:_ Because of the distributed nature of Blockchain technology across the MileChain Community, there's no central point of failure.<br>
+* _Privacy:_ People get to be in complete control of their data, as there is no central authority aiming at collecting, mining and monetizing data as it is the case with other (IoT) technologies.<br>
+* _Rights preserved:_ Rights and freedoms are clear and enforceable, as they become part of the Blockchain (e.g. rights of miners, i.e. neighborhood / colleague cars). Transactions (i.e. adding the vehicle's new mileage to the Blockchain) are only allowed to proceed when predefined benchmarks have been reached and agreed upon by all parties (miners, i.e. neighborhood & colleague cars).<br>
+* _Inclusion:_ Every car holder or prospective car buyer in the world should have the ability to participate in the global Mileage Blockchain economy (provided some technical requirements, such as e.g. a WiFi enabled car).<br>
 
 (Source: [The 7 Design Principles of a Blockchain Economy] (https://steemit.com/steemit/@antifragile/the-7-design-principles-of-a-blockchain-economy))
 
