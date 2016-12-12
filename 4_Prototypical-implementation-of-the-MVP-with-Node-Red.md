@@ -104,14 +104,6 @@ Click [here](http://hhz-steps-app.mybluemix.net/red/#flow/58e28b68.683b0c) to op
 
 # 4. Possible User Interface (Prototype)
 
-**Case 1: Successful vehicle identification number proof**
-
-[Prototype_Successful](http://z9e7gn.axshare.com/success_autoscout24.html)
-
-**Case 2: Failed vehicle identification number proof**
-
-[Prototype_Failed](http://z9e7gn.axshare.com/fail_autoscout24.html)
-
 In order to visualize our solution and to test the user value of our blockchain IoT app, we have build a low-fidelity, but clickable prototype.
 
 We used [Axure](https://www.axure.com/) to create our prototype. Axure is a wireframing, prototyping, documentation and specification software tool.
@@ -129,4 +121,10 @@ To test the mileage, the potential buyer needs to get the ID from the current ca
 
 When the proof was successful, the user gets access to an overview as well as all entries, which has been written into the blockchain. Otherwise the access will be denied. 
 
+**Case 1: Successful vehicle identification number proof**
 
+[Prototype_Successful](http://z9e7gn.axshare.com/success_autoscout24.html)
+
+**Case 2: Failed vehicle identification number proof**
+
+[Prototype_Failed](http://z9e7gn.axshare.com/fail_autoscout24.html)
