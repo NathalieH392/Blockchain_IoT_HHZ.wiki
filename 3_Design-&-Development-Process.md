@@ -28,7 +28,7 @@ He send a request to see the verified status (mileage history) and if it is posi
 
 Our second scenario describes an offline used car purchase. The first steps are similar to our online use case. 
 After the car owner has registered on milechain.de and integrated the mileage status. He has to pay a monthly fee. 
-The miner receives money for receiving mileage date regulary. His task is to verify the car mileage status.  If the car owner wants to sell a car and finds a buyer there is the option that the buyer can request via an app the verified mileage stats (history). The blockchain application only checks the mileage history. The car owner approves the request and sends the verified mileage to the car owner if it is verified/true. 
+The miner receives money for receiving mileage date regulary. His task is to verify the car mileage status.  If the car owner wants to sell a car and finds a buyer there is the option that the buyer can request via an app the verified mileage stats (history). The blockchain application only checks the mileage history. The car owner approves the request and sends the verified mileage to the car buyer if it is verified/true. 
 
 # 3. Entwurf eines MVP
 
