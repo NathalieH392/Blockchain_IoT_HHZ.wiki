@@ -110,7 +110,7 @@ We used [Axure](https://www.axure.com/) to create our prototype. Axure is a wire
 
 For our test case we have assumed, that the solution is already developed and implemented as a widget at partner websites, like [autoscout24.de](https://www.autoscout24.de/).
 
-![](https://picload.org/image/raoolcog/autoscoutwidgetimplementation.png)
+![](https://picload.org/image/raoolcig/autoscoutwidgetimplementation.png)
 
 The widget then links to our own MileChain website, where the user can prove the validation of its car mileage. 
 
