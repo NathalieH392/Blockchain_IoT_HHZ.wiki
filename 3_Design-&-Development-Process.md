@@ -58,6 +58,10 @@ Design Patterns provide well known ways to solve design problems commonly encoun
 
 IoT presents design problems in many areas and at many levels in the system. There are many diverse use cases, with different resource constraints, and with many standards, products, and technologies available. How do we determine which are appropriate, what the specific advantages and disadvantages are without a context from which to evaluate their use? ([Source](http://iot-datamodels.blogspot.de/2014/05/design-patterns-for-internet-of-things.html))
 
+**Design Principles for IoT Applications**
+
+[Selected Design Principles, see Page 35] (http://kfrusrv1.reutlingen-university.de/moodle/pluginfile.php/10316/mod_resource/content/0/05_IoT_Anwendungen.pdf)
+
 **Design Principles for Blockchain based Applications**
 
 [The 7 Design Principles of a Blockchain Economy] (https://steemit.com/steemit/@antifragile/the-7-design-principles-of-a-blockchain-economy)
