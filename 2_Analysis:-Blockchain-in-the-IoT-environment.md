@@ -39,9 +39,9 @@ Slock.it also develops other applications for blockchain. For example, bicycle l
 **Source:** [Slock.it - Wired] (https://www.wired.de/collection/business/die-blockchain-im-alltag-vier-beispiele-wie-das-geht), [Slock.it - YouTube] (https://www.youtube.com/watch?v=qzaNr_Rp2Hs) <br>
 <br><br><br>
 **Blockchain automation** <br>
-The blockchain technology could be used in the future for numerous automation measures. For example, the Australian software company Edgelogic has already presented a concept on how Blockchain technology could act as a bridge between digital payments and the Internet of Things. A possible application area would be Smart Homes. Smart Homes are residential areas in which certain processes can be automated or remote controlled. Blockchain technology could open up new possibilities. For example, if a sensor in the house notices that a water line is damaged, this would trigger a series of instructions. Thus, a digital payment could automatically be made to a craftsman, who immediately comes around and solves the problem. A damage could be remedied before the home owner even remembers this at all.
+The blockchain technology could be used in the future for numerous automation measures. For example, the Australian software company Edgelogic has already presented a concept on how Blockchain technology could act as a bridge between digital payments and the Internet of Things. A possible application area would be Smart Homes. Smart Homes are residential areas in which certain processes can be automated or remote controlled. Blockchain technology could open up new possibilities. For example, if a sensor in the house notices that a water line is damaged, this would trigger a series of instructions. Thus, a digital payment could automatically be made to a craftsman, who immediately comes around and solves the problem. A damage could be remedied before the home owner even remembers this at all. <br>
 **Source:** [Edgelogic - Zweiblog] (http://www.zweiblog.com/2016/06/7-aufregende-anwendungen-der-blockchain-technologie/)
-
+<br><br><br>
 
 
 
