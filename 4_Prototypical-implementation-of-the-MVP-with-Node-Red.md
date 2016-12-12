@@ -106,18 +106,20 @@ Click [here](http://hhz-steps-app.mybluemix.net/red/#flow/58e28b68.683b0c) to op
 
 **Case 1: Successful vehicle identification number proof**
 
-[Prototype](http://z9e7gn.axshare.com/success_autoscout24.html)
+[Prototype_Successful](http://z9e7gn.axshare.com/success_autoscout24.html)
 
 **Case 2: Failed vehicle identification number proof**
 
-[Prototype](http://z9e7gn.axshare.com/fail_autoscout24.html)
+[Prototype_Failed](http://z9e7gn.axshare.com/fail_autoscout24.html)
 
 In order to visualize our solution and to test the user value of our blockchain IoT app, we have build a low-fidelity, but clickable prototype.
 
 We used [Axure](https://www.axure.com/) to create our prototype. Axure is a wireframing, prototyping, documentation and specification software tool.
 
 For our test case we have assumed, that the solution is already developed and implemented as a widget at partner websites, like [autoscout24.de](https://www.autoscout24.de/).
+
 BILD ZEIGEN HIER
+
 The widget then links to our own MileChain website, where the user can prove the validation of its car mileage. 
 
 In general the design is kept simply and can be expanded later, based on user research and with new features. 
