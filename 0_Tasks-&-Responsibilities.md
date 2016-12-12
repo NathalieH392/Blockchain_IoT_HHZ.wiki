@@ -25,7 +25,7 @@
 - Support for "Design Priciples", Lead Nathalie Hasreiter
 
 ### Kimia Faghihi:
-- Lead for Introduction to Internet of Things, Blockchain technology, Smart Contracts, & IBM Bluemix
+- Lead for Introduction to IoT, Blockchain technology, Smart Contracts, and IBM Bluemix
 - Lead for Analysis: Blockchain in the IoT environment (Definition of Bitcoins, analysis of general applications of Blockchain, and use of Blockchain in the IoT environment)
 - Lead for Documentation in GitHub: Tasks, structure & traceability: Procedure in picture & text
 
