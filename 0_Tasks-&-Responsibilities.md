@@ -26,8 +26,8 @@
 
 ### Kimia Faghihi:
 - Lead for Introduction to Internet of Things, Blockchain technology, Smart Contracts, and IBM Bluemix
-- Lead for Analysis: Blockchain in the IoT environment (Definition of Bitcoins, analysis of general applications of Blockchain technology, and use of Blockchain in the IoT environment)
-- Lead for Documentation in GitHub: Tasks, structure and traceability: Procedure in picture and text
+- Lead for Analysis: Blockchain in the IoT environment (Definition of Bitcoins, analysis of general applications of Blockchain, and use of Blockchain in the IoT environment)
+- Lead for Documentation in GitHub: Tasks, structure & traceability: Procedure in picture & text
 
 ### Nathalie Hasreiter: 
 - Interface Communication between Team Business and Team Development (Sven Sommer)
