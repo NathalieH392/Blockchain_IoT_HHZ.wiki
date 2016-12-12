@@ -1,6 +1,8 @@
 # 1. Prototypical implementation in general
 As already said, the topic of this project is saving the mileage status of cars using the Blockchain technology. Since we were not able to test this idea with real cars, we decided to use the step counts from a smartwatch instead. This is because it enabled us to "kind of" simulate our idea and demonstrate a possible scenario of it using the Google Fit API and Node Red. The counting step scenario is basically like the mileage status of cars. We are getting the number of steps per day from a smartwatch and check whether this number of steps is higher than the previous number of steps. However, we are aware of the fact that the number of steps always starts at **zero** once a new day begins. Nevertheless, we decided to choose this scenario to demonstrate our idea of making _private car selling more secure and more transparent_ by constantly writing the mileage status in a Blockchain. Additionally an auditor has to check wether the milage status is correct or not (for simulating the different auditors of a blockchain).
 
+![](https://picload.org/image/raoodcpg/architecture.png)
+
 # 2. Google Fit API
 The Google Fit API could be accessed on two different ways:
 
