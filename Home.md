@@ -1,3 +1,5 @@
+![](https://picload.org/image/raoolpld/milechainlogo.png)
+
 # Tasks of the project "MileChain"
 1_ Initiation
 - Definition of Blockchain (BC) Technologie and Smart Contracts
