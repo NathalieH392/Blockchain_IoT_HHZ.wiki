@@ -54,25 +54,28 @@ Source: http://www.expressiveproductdesign.com/value-proposition-canvas/
 
 # 4. Design Principles
 
-**Design Patterns are reusable solutions to common problems**
+**Design Patterns are reusable Solutions to common Problems**
 
 Design Patterns provide well known ways to solve design problems commonly encountered in a particular discipline or problem domain. As an example, three different design patterns to handle traffic flow at a road intersection are stop signs, traffic lights, and roundabout. Each have advantages and disadvantages specific to particular traffic patterns and other contextual factors.
 
 IoT presents design problems in many areas and at many levels in the system. There are many diverse use cases, with different resource constraints, and with many standards, products, and technologies available. How do we determine which are appropriate, what the specific advantages and disadvantages are without a context from which to evaluate their use?
 
 (Source: [Design Patterns for an Internet Of Things](http://iot-datamodels.blogspot.de/2014/05/design-patterns-for-internet-of-things.html))
-<br><br>
-In the following, the Design Principles for IoT and Blockchain Applications are applied to the MileChain Use Case.
 
+For more Design Principles in Blockchain Use Cases see<br>
+* [Design Principles for Bitcoin] (https://www.linkedin.com/pulse/block-chain-series-part-2-bitcoin-design-principles-dieter-halfar)
+* [Design Principles for Connected Car Scenario] (http://www.vamsitalkstech.com/?cat=2)
 
-**Design Principles for IoT Applications**
+In the following, the Design Principles for IoT and Blockchain Appliances are adopted to the MileChain Use Case.
+
+**Design Principles for IoT Appliances**
 * _Invisibility:_ The Blockchain technology operates "invisibly" in the background, that means the user doesn't use it separately, i.e. in addition to the vehicle (a GUI is only required to access the Blockchain data in order to check its integrity e.g. before a private car purchase).<br>
 * _Manual Override:_ This principle does not apply to Blockchain applications. The car users cannot manually override the automated settings set by the Blockchain technology - i.e. the mileage data - as this would collide with the Blockchain principle of Integrity.<br>
 * _Feedback:_ Although the Blockchain technology operates in invisible and cannot manually be overrode, the Blockchain technology and its status still need to be transparent and accountable. That means car owners and prospect buyers of vehicles need to be able to access the Blockchain data.<br>
 
 (Source: [Selected Design Principles (Page 35)] (http://kfrusrv1.reutlingen-university.de/moodle/pluginfile.php/10316/mod_resource/content/0/05_IoT_Anwendungen.pdf))
 
-**Design Principles for Blockchain based Applications**
+**Design Principles for Blockchain based Appliances**
 * _Networked Integrity:_ Text<br>
 * _Distributed Power:_ Text<br>
 * _Value as Incentive:_ Text<br>
@@ -81,11 +84,7 @@ In the following, the Design Principles for IoT and Blockchain Applications are 
 * _Rights preserved:_ Text<br>
 * _Inclusion:_ Text<br>
 
-(Source: [The 7 Design Principles of a Blockchain Economy:] (https://steemit.com/steemit/@antifragile/the-7-design-principles-of-a-blockchain-economy))
-
-[Bitcoin:] (https://www.linkedin.com/pulse/block-chain-series-part-2-bitcoin-design-principles-dieter-halfar) Authentication of Ownership, Validation of Transaction Data and Sequence, Network Resilience and Fault Tolerance, Incentive to participate, Privacy
-
-[Car Scenario] (http://www.vamsitalkstech.com/?cat=2)
+(Source: [The 7 Design Principles of a Blockchain Economy] (https://steemit.com/steemit/@antifragile/the-7-design-principles-of-a-blockchain-economy))
 
 # 5. IoT Architecture Classification
 ![](http://blog.cobia.net/cobiacomm/wp-content/uploads/2014/05/iot-refarch.png)
