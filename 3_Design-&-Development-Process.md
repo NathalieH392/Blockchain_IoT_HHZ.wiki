@@ -66,7 +66,7 @@ For more Design Principles in Blockchain Use Cases see<br>
 * [Design Principles for Bitcoin] (https://www.linkedin.com/pulse/block-chain-series-part-2-bitcoin-design-principles-dieter-halfar)
 * [Design Principles for Connected Car Scenario] (http://www.vamsitalkstech.com/?cat=2)
 
-In the following, the Design Principles for IoT and Blockchain Appliances are adopted to the MileChain Use Case. The defined principles are the basis for further development and implementation of the Blockchain appliance.
+In the following, the Design Principles for IoT and Blockchain Appliances are adopted to the MileChain Use Case. The defined principles are the basis for further development and implementation of the Blockchain appliance (see [04_] (https://github.com/NathalieH392/Blockchain_IoT_HHZ/wiki/4_Prototypical-implementation-of-the-MVP-with-Node-Red)).
 
 **Design Principles for IoT Appliances**
 * _Invisibility:_ The Blockchain technology operates "invisibly" in the background, that means the user doesn't use it separately, i.e. in addition to the vehicle (a GUI is only required to access the Blockchain data in order to check its integrity e.g. before a private car purchase).<br>
