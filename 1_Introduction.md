@@ -12,7 +12,7 @@ Blockchain is a decentralized and replicated database with an extensible list of
 **The Key Characteristics of Blockchain in a Nutshell:**<br>
 Transactions, Blocks, Distribution & Decentralization, Mining, Proof of Work, Reward, Confirmation
 <br><br>
-To better understand Blockchain, watch the following Video..
+To better understand Blockchain, watch the following Video:
 [What is Blockchain?](https://www.ted.com/talks/bettina_warburg_how_the_blockchain_will_radically_transform_the_economy?utm_source=tedcomshare&utm_medium=referral&utm_campaign=tedspread)
 <br><br>
 **Sources:** [Deloitte] (https://www2.deloitte.com/content/dam/Deloitte/de/Documents/Innovation/Vorstellung%20der%20Blockchain-Technologie.pdf), [Retarus] (https://www.retarus.com/blog/de/was-ist-blockchain-und-was-ist-so-spannend-an-blockchain/)
