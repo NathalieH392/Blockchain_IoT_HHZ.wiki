@@ -50,7 +50,42 @@ console.log(response.bucket[0].dataset[0].point[0].value[0].intVal);
 # 3. Node Red Implementation
 To start the overall Node Red application, we had to use an _inject input_ with the possibility to click a **start button**. Once the button is clicked, the _GoogleFit function_ is executed and connects to a smartwatch (in our case Sony Smartwatch 3). This smartwatch saves the number of steps walked each day. Within this function, the application asks for the step count from the smartwatch for a given time which we determined. After getting the number of steps, the function saves these into an array. The _http request_ simply illustrates that a **post** function is used in this case.
 
-The next step _- device payload -_  is about getting the number of steps from the array. Once you deployed the Node Red application, it always starts with asking for the first number within the array. If you click the inject input button once again, this function will deliver the second number from the array. The number of steps will be returned in JSON format. After this step the flow has to be separated because the number of steps has to be sent to the IBM IoT Platform to continue working with it and this number has to use the _Mail Text_ function to send this information to partners who have to verify this number in the next step. This is done by using the _mail_ application of Node Red. In this case Node Red creates an Email with the number of steps and sends it to one auditor, so that the number of steps can be approved.
+// POST Request for Accessing the Google fit data (similar to the request in the Google Fit section in this Wiki)
+msg.url= "https://www.googleapis.com/fitness/v1/users/me/dataset:aggregate" ;
+
+msg.method ="POST" ;
+
+msg.headers = {
+    "Host": "www.googleapis.com",
+    "Authorization": "Bearer ya29.CjCyA4n9rMVDiWpZV2HFZBe4oWG7bggYO4zN4_jqn27KJkyf-rmRNlWANeET0A2hRrU",
+    "Content-type": "application/json"
+         
+     };
+
+// The Authorization Bearer (starting with ya29.) has to be changed every 3600 seconds. 
+     
+msg.payload= {
+  "aggregateBy": [{
+    "dataTypeName": "com.google.step_count.delta",
+    "dataSourceId": "derived:com.google.step_count.delta:com.google.android.gms:estimated_steps"
+  }],
+  "bucketByTime": { "durationMillis": 86400000 },
+  "startTimeMillis": 1475272800000,
+  "endTimeMillis": 1476914400000 };
+     return msg;
+
+//  Start and end time in milli seconds
+
+The next step _- device payload -_  is about getting the number of steps from the array. Once you deployed the Node Red application, it always starts with asking for the first number within the array. If you click the inject input button once again, this function will deliver the second number from the array. The number of steps will be returned in JSON format in an MQTT message. After this step the flow has to be separated because the number of steps has to be sent to the IBM IoT Platform to continue working with it and this number has to use the _Mail Text_ function to send this information to partners who have to verify this number in the next step. This is done by using the _mail_ application of Node Red. In this case Node Red creates an Email with the number of steps and sends it to one auditor, so that the number of steps can be approved.
+
+// Loading all steps into the stepcountarray
+
+var stepCountArray = [];
+for(var i = 0; i < msg.payload.bucket.length; i++){
+  stepCountArray.push(msg.payload.bucket[i].dataset[0].point[0].value[0].intVal);
+}
+msg.payload = stepCountArray;
+return msg;
 
 In the next part it starts with receiving the number of steps from the former step as well as constantly looking at the inbox from our mail account, if the auditor has confirmed the new value of steps we sent him. This auditor acts according to the blockchain idea, because it checks whether the new value submitted is valid or not. At the same time the technology itself decides whether the new submitted value of steps is higher than the previous number. That means we have eventually two authorities that check the new value of steps that were just uploaded. In node red this is both implemented using the _switch_ possibility. In the case of the email part, this function is looking at each new email received and searches if this mail contains the phase "ich stimme zu". If that is true, the output will be: "Konsens erreicht". If not, the number was not approved by the auditor and there is "Kein Konsens erreicht". Same is true for the second part in which the car itself checks if the new value is working. If the number of steps that was just submitted is higher than the previous number, we will receive a notification that the new number "is working". If that is not the case, the answer will be: "this new value is not valid".
 
