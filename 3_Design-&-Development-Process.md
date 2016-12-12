@@ -17,7 +17,7 @@ Picture/Text
 
 ## 2.2 S-BPM
 
-![](https://i.imgsafe.org/ecd5a58cc5.jpg)
+![](https://i.imgsafe.org/ece3c9d8eb.jpg)
 
 ![](https://i.imgsafe.org/ecd5af22c6.jpg)
 
