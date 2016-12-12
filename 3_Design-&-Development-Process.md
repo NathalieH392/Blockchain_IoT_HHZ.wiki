@@ -60,11 +60,11 @@ IoT presents design problems in many areas and at many levels in the system. The
 
 **Design Principles for IoT Applications**
 
-[Selected Design Principles, see Page 35] (http://kfrusrv1.reutlingen-university.de/moodle/pluginfile.php/10316/mod_resource/content/0/05_IoT_Anwendungen.pdf)
+[Selected Design Principles (see Page 35):] (http://kfrusrv1.reutlingen-university.de/moodle/pluginfile.php/10316/mod_resource/content/0/05_IoT_Anwendungen.pdf) Invisibility, Manual Override, Feedback
 
 **Design Principles for Blockchain based Applications**
 
-[The 7 Design Principles of a Blockchain Economy] (https://steemit.com/steemit/@antifragile/the-7-design-principles-of-a-blockchain-economy)
+[The 7 Design Principles of a Blockchain Economy:] (https://steemit.com/steemit/@antifragile/the-7-design-principles-of-a-blockchain-economy) Networked Integrity, Distributed Power, Value as Incentive, Security, Privacy, Rights preserved, Inclusion
 
 [Bitcoin] (https://www.linkedin.com/pulse/block-chain-series-part-2-bitcoin-design-principles-dieter-halfar)
 
