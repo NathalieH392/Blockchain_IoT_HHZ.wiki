@@ -42,8 +42,10 @@ Slock.it also develops other applications for blockchain. For example, bicycle l
 The blockchain technology could be used in the future for numerous automation measures. For example, the Australian software company Edgelogic has already presented a concept on how Blockchain technology could act as a bridge between digital payments and the Internet of Things. A possible application area would be Smart Homes. Smart Homes are residential areas in which certain processes can be automated or remote controlled. Blockchain technology could open up new possibilities. For example, if a sensor in the house notices that a water line is damaged, this would trigger a series of instructions. Thus, a digital payment could automatically be made to a craftsman, who immediately comes around and solves the problem. A damage could be remedied before the home owner even remembers this at all. <br>
 **Source:** [Edgelogic - Zweiblog] (http://www.zweiblog.com/2016/06/7-aufregende-anwendungen-der-blockchain-technologie/)
 <br><br>
-
-
+**Blockchain to improve supply chains** <br>
+Many large companies already have the blockchain technology in mind in order to make supply chains easier and more robust. The blockchain could record every step a product has taken within a supply chain. In addition, the origin of products can be demonstrated. This would provide consumers with more transparency as to the place where their products originated. For example, a buyer could see which region a specific product comes from, whether it was used to produce child labor, or which way a product was taken to ultimately get into his hands. This technology is particularly interesting in the food sector. Many buyers are very interested in what ingredients are contained in certain products and where they come from. Blockchain technology could provide more transparency in this industry, which would benefit buyers. <br>
+**Source:** [Supply Chain - Zweiblog] (http://www.zweiblog.com/2016/06/7-aufregende-anwendungen-der-blockchain-technologie/)
+<br><br>
 
 * Blockchain, Industrie 4.0 und IoT: [faizod.com] (http://faizod.com/blockchain-industrie-4-0-und-das-internet-der-dinge/)
 
