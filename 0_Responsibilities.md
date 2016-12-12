@@ -1,6 +1,6 @@
-# 1. Responsibilities in the teams
+# Responsibilities in the teams
 
-## 2.1 Team Business
+## Team Business
 (Interface: Nathalie Hasreiter)
 
 ### Daniel Kranz:
@@ -23,12 +23,12 @@
 - Lead for "Subject-oriented BPM" for the two use cases
 
 <br>
-## 2.2 Team Development
+## Team Development
 (Interface: Sven Sommer)
 
 ### Christopher Bernsdorf:
 - Deciding on prototypical implementation for our Use Case
-- Lead of realizing of Google Fit Api and Node Red Application
+- Lead of realizing of Google Fit API and Node Red Application
 - Support in the process of determination + explanation of IoT Architecture 
 
 ### Mate Skako:
