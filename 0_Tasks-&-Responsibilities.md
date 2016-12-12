@@ -16,7 +16,7 @@
 # 2. Responsibilities in the teams
 
 ## 2.1 Team Business
-(Schnittstelle: Nathalie Hasreiter)
+(Interface: Nathalie Hasreiter)
 
 ### Daniel Kranz:
 -
@@ -29,9 +29,9 @@
 - Documentation in GitHub: Tasks, structure and traceability: Procedure in picture and text
 
 ### Nathalie Hasreiter: 
-- Schnittstellenkommunikation zwischen Team Business & Team Entwicklung (Sven Sommer)
-- Lead für "Entwurfsprinzipien", Support Sven Sommer
-- Support für "Einordnung in IoT Architekturen", Lead Sven Sommer
+- Interface Communication between Team Business and Team Development (Sven Sommer)
+- Lead for "Design Principles", Support Sven Sommer
+- Support for "IoT Architecture Classification", Lead Sven Sommer
 
 ### Raphael Schlosser:
 -
@@ -40,7 +40,7 @@
 
 
 ## 2.2 Team Development
-(Schnittstelle: Sven Sommer)
+(Interface: Sven Sommer)
 
 ### Christopher Bernsdorf:
 -
