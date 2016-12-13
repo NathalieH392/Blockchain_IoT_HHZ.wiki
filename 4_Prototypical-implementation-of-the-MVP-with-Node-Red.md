@@ -133,9 +133,11 @@ To test the mileage, the potential buyer needs to get the ID from the current ca
 
 ![](https://picload.org/image/raooliii/finabfrage.png)
 
-When the proof was successful, the user gets access to an overview as well as all entries, which has been written into the blockchain.
+When the proof was successful, the user gets access to an overview ...
 
 ![](https://picload.org/image/raoolipi/ubersicht.png)
+
+... as well as all entries, which has been written into the blockchain.
 
 ![](https://picload.org/image/raooliwo/einzelsicht.png)
 
