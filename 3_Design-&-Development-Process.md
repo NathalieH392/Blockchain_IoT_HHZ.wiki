@@ -60,8 +60,8 @@ IoT presents design problems in many areas and at many levels in the system. The
 **Source:** [Design Patterns for an Internet Of Things] (http://iot-datamodels.blogspot.de/2014/05/design-patterns-for-internet-of-things.html)
 <br><br><br>
 For more Design Principles in Blockchain Use Cases see<br>
-* [Design Principles for Bitcoin] (https://www.linkedin.com/pulse/block-chain-series-part-2-bitcoin-design-principles-dieter-halfar)
-* [Design Principles for Connected Car Scenario] (http://www.vamsitalkstech.com/?cat=2)
+** [Design Principles for Bitcoin] (https://www.linkedin.com/pulse/block-chain-series-part-2-bitcoin-design-principles-dieter-halfar)
+** [Design Principles for Connected Car Scenario] (http://www.vamsitalkstech.com/?cat=2)
 <br><br>
 In the following, the Design Principles for IoT and Blockchain Appliances are adopted to the MileChain Use Case. The defined principles are the basis for further development and implementation of the Blockchain appliance (see [4_Prototypical implementation of the MVP with Node Red] (https://github.com/NathalieH392/Blockchain_IoT_HHZ/wiki/4_Prototypical-implementation-of-the-MVP-with-Node-Red)).
 <br><br><br>
