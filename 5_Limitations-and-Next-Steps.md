@@ -11,7 +11,7 @@
 * In our case we are limited to one Auditor (using Email communication)
 * Required refresh of Bearer Token for Google Fit API
 * Debug console of Node Red is the only possibility to show our results - however, we designed a User Interface (UI) to demonstrate the "look & feel" of our idea
-
+<br>
 
 # Next Steps
 * Review the business relevant value for this use case
