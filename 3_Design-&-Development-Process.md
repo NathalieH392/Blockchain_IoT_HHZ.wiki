@@ -82,14 +82,15 @@ In the following, the Design Principles for IoT and Blockchain Appliances are ad
  * _Inclusion:_ Every car holder or prospective car buyer in the world should have the ability to participate in the global Mileage Blockchain economy (provided some technical requirements, such as e.g. a WiFi enabled car).<br>
 <br><br>
 **Source:** [The 7 Design Principles of a Blockchain Economy] (https://steemit.com/steemit/@antifragile/the-7-design-principles-of-a-blockchain-economy)
-<br><br><br>
+<br><br>
+
 # 5. IoT Architecture Classification
 <br>
 ![](https://picload.org/image/raooapwo/iotarchitecture.png)
 <br><br>
 The explanation of the above shown IoT Architecture can be found in the following table:
 ![](https://picload.org/image/raooapcd/architecture_tabelle.png)
-<br><br><br>
+<br><br>
 
 # 6. Business relevant Value
 <br>
