@@ -19,5 +19,5 @@
 * Use the S-BPM framework and automate the described process using a modelling tool
 * Connect Node Red Application with the proposed UI
 * Verify our idea using a "real" Blockchain environment (IBM Bluemix Blockchain Service)
-* Test this use case & user interface with real world data and cars
+* Test this use case & user interface prototype with real world data and cars
 * Enlarge the project scope without a limited time frame
