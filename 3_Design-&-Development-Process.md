@@ -12,11 +12,13 @@ That is why we have considered storing the mileage status of cars in a blockchai
 <br><br>
 **Source:** [Blockchain Technology] (https://github.com/NathalieH392/Blockchain_IoT_HHZ/wiki/1_Introduction#12-blockchain-technology)
 <br><br><br>
-# 2. Beschreibung der Anwendung <br>
+# 2. Entwurf des MVP basierend auf der Design Thinking Methode <br>
+
 ## 2.1 Canvas Modelle <br>
 Picture/Text
 <br><br><br>
-## 2.2 S-BPM <br>
+
+## 2.2 Subject-based Business Process Modelling <br>
 ![](https://i.imgsafe.org/ece3c9d8eb.jpg)
 <br><br>
 Our first scenario describes a used car purchase online. We have identified five roles who are involved in this.
