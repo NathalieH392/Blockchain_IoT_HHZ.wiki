@@ -13,7 +13,6 @@
 - Lead for Documentation in GitHub: Tasks, structure & traceability: Procedure in picture & text
 
 ### Nathalie Hasreiter: 
-- Interface Communication between Team Business and Team Development (Sven Sommer)
 - Lead for "Design Principles"
 - Lead for Business relevant Value (according to E. Fleisch)
 - Lead for Application of Blockchain Characteristics to MileChain Use Case
