@@ -32,7 +32,7 @@ Our second scenario describes an offline used car purchase. The first steps are 
 After the car owner has registered on milechain.de and integrated the mileage status. He has to pay a monthly fee. 
 The miner receives money for receiving mileage date regulary. His task is to verify the car mileage status.  If the car owner wants to sell a car and finds a buyer there is the option that the buyer can request via an app the verified mileage stats (history). The blockchain application only checks the mileage history. The car owner approves the request and sends the verified mileage to the car buyer if it is verified/true. 
 <br><br><br>
-# 3. Entwurf eines MVP
+
 <br>
 **Product Vision Board** <br>
 As a first step, the product vision board is built to define the vision. The vision is created by elaborating on the target group and their anticipated (validated by tests) needs. To overcome those needs a product with its capabilities is explained.
