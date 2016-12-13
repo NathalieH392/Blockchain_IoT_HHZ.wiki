@@ -1,7 +1,6 @@
 # Responsibilities in the teams
 
 ## Team Business
-(Interface: Nathalie Hasreiter)
 
 ### Daniel Kranz:
 - Lead for identification & development of the business idea "MileChain" using design thinking tools like the Lean Canvas Model, Value Proposition Canvas & Product Vision Board
@@ -24,7 +23,6 @@
 
 <br>
 ## Team Development
-(Interface: Sven Sommer)
 
 ### Christopher Bernsdorf:
 - Deciding on prototypical implementation for our Use Case
