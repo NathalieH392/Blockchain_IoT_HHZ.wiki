@@ -9,55 +9,56 @@ That is why we have considered storing the mileage status of cars in a blockchai
 <br><br><br>
 ##1.3 Application of Blockchain Characteristics to MileChain Use Case
 ![](https://i.imgsafe.org/ec60921fb2.jpeg)
-Source: [Blockchain Technology](https://github.com/NathalieH392/Blockchain_IoT_HHZ/wiki/1_Introduction#12-blockchain-technology)
-
-# 2. Beschreibung der Anwendung
-## 2.1 Canvas Modelle
+<br><br>
+**Source:** [Blockchain Technology] (https://github.com/NathalieH392/Blockchain_IoT_HHZ/wiki/1_Introduction#12-blockchain-technology)
+<br><br><br>
+# 2. Beschreibung der Anwendung <br>
+## 2.1 Canvas Modelle <br>
 Picture/Text
-
-## 2.2 S-BPM
-
+<br><br><br>
+## 2.2 S-BPM <br>
 ![](https://i.imgsafe.org/ece3c9d8eb.jpg)
-
+<br>
 Our first scenario describes a used car purchase online. We have identified five roles who are involved in this.
 The car owner has to register on a webpage (www.milechain.de) and integrates the current mileage stats in a community. The car owner has to pay a monthly use fee on milechain.de. The next step would be that the miner receive a certain date and mileage status to verify the car mileage. 
 If the car owner wants to sell his car, he has to upload his car to Autoscout24. The potential car buyer is looking for a car on the platform and is interested in seeing the verified mileage status of the used car. 
 He send a request to see the verified status (mileage history) and if it is positive the car buyer can contact the car owner. If it is negative the potential car buyer get a notification. 
-
+<br>
 ![](https://i.imgsafe.org/ecd5af22c6.jpg)
-
+<br>
 Our second scenario describes an offline used car purchase. The first steps are similar to our online use case. 
 After the car owner has registered on milechain.de and integrated the mileage status. He has to pay a monthly fee. 
 The miner receives money for receiving mileage date regulary. His task is to verify the car mileage status.  If the car owner wants to sell a car and finds a buyer there is the option that the buyer can request via an app the verified mileage stats (history). The blockchain application only checks the mileage history. The car owner approves the request and sends the verified mileage to the car buyer if it is verified/true. 
-
+<br><br><br>
 # 3. Entwurf eines MVP
-
-**Product Vision Board**
+<br><br>
+**Product Vision Board** <br>
 As a first step, the product vision board is built to define the vision. The vision is created by elaborating on the target group and their anticipated (validated by tests) needs. To overcome those needs a product with its capabilities is explained.
-
+<br>
 ![](https://i.imgsafe.org/ea468ac1aa.jpg)
-
-**Lean Canvas Model**
+<br><br>
+**Lean Canvas Model** <br>
 The Lean Canvas Model takes the reader from the actual problem of the user to the solution with its key metrics and the USP, which is in the center of the whole framework. The unfair advantage is a component, which cannot be copied by competitors quickly. Furthermore, channels and segments are defined for marketing activities. Costs and revenue streams are listed below to ensure financial visibility.
-
+<br>
 ![](https://i.imgsafe.org/ea468471ea.jpg)
-
-**Value Proposition Canvas**
+<br><br>
+**Value Proposition Canvas** <br>
 The Value Proposition Canvas indeed develops out of the Lean Canvas. It focuses on the customer's job, his pains and gains and what the solution/product changes.
-
+<br>
 ![](https://i.imgsafe.org/ea555e5258.jpg)
-Source: http://www.expressiveproductdesign.com/value-proposition-canvas/
-
+<br><br>
+**Source:** [Expressive Product Design] (http://www.expressiveproductdesign.com/value-proposition-canvas/)
+<br><br><br>
 # 4. Design Principles
-
+<br><br>
 **Design Patterns are reusable Solutions to common Problems**
-
+<br>
 Design Patterns provide well known ways to solve design problems commonly encountered in a particular discipline or problem domain. As an example, three different design patterns to handle traffic flow at a road intersection are stop signs, traffic lights, and roundabout. Each have advantages and disadvantages specific to particular traffic patterns and other contextual factors.
-
+<br>
 IoT presents design problems in many areas and at many levels in the system. There are many diverse use cases, with different resource constraints, and with many standards, products, and technologies available. How do we determine which are appropriate, what the specific advantages and disadvantages are without a context from which to evaluate their use?
-
-(Source: [Design Patterns for an Internet Of Things](http://iot-datamodels.blogspot.de/2014/05/design-patterns-for-internet-of-things.html))
-
+<br><br>
+**Source:** [Design Patterns for an Internet Of Things] (http://iot-datamodels.blogspot.de/2014/05/design-patterns-for-internet-of-things.html)
+<br><br>
 For more Design Principles in Blockchain Use Cases see<br>
 * [Design Principles for Bitcoin] (https://www.linkedin.com/pulse/block-chain-series-part-2-bitcoin-design-principles-dieter-halfar)
 * [Design Principles for Connected Car Scenario] (http://www.vamsitalkstech.com/?cat=2)
@@ -67,10 +68,10 @@ In the following, the Design Principles for IoT and Blockchain Appliances are ad
 **Design Principles for IoT Appliances**
 * _Invisibility:_ The Blockchain technology operates "invisibly" in the background, that means the user doesn't use it separately, i.e. in addition to the vehicle (a GUI is only required to access the Blockchain data in order to check its integrity e.g. before a private car purchase).<br>
 * _Manual Override:_ This principle does not apply to Blockchain applications. The car users cannot manually override the automated settings set by the Blockchain technology - i.e. the mileage data - as this would collide with the Blockchain principle of Integrity.<br>
-* _Feedback:_ Although the Blockchain technology operates in invisible and cannot manually be overrode, the Blockchain technology and its status still need to be transparent and accountable. That means car owners and prospect buyers of vehicles need to be able to access the Blockchain data.<br>
-
-(Source: [Selected Design Principles (Page 35)] (http://kfrusrv1.reutlingen-university.de/moodle/pluginfile.php/10316/mod_resource/content/0/05_IoT_Anwendungen.pdf))
-
+* _Feedback:_ Although the Blockchain technology operates in invisible and cannot manually be overrode, the Blockchain technology and its status still need to be transparent and accountable. That means car owners and prospect buyers of vehicles need to be able to access the Blockchain data.
+<br><br>
+**Source:** [Selected Design Principles (Page 35)] (http://kfrusrv1.reutlingen-university.de/moodle/pluginfile.php/10316/mod_resource/content/0/05_IoT_Anwendungen.pdf)
+<br><br><br>
 **Design Principles for Blockchain based Appliances**
 * _Networked Integrity:_ The Mileage Blockchain is spread out over several community members, i.e. car owners. Therefore it is called "networked". The participants in the Mileage Blockchain economy are incentivized to maintain "integrity", as every interaction is indelibly recorded.<br>
 * _Distributed Power:_ No single car holder or organization has outsized control over the whole Mileage Blockchain or access to an outsized amount of mileage data.<br>
@@ -79,8 +80,8 @@ In the following, the Design Principles for IoT and Blockchain Appliances are ad
 * _Privacy:_ People get to be in complete control of their data, as there is no central authority aiming at collecting, mining and monetizing data as it is the case with other (IoT) technologies.<br>
 * _Rights preserved:_ Rights and freedoms are clear and enforceable, as they become part of the Blockchain (e.g. rights of miners, i.e. neighborhood / colleague cars). Transactions (i.e. adding the vehicle's new mileage to the Blockchain) are only allowed to proceed when predefined benchmarks have been reached and agreed upon by all parties (miners, i.e. neighborhood & colleague cars).<br>
 * _Inclusion:_ Every car holder or prospective car buyer in the world should have the ability to participate in the global Mileage Blockchain economy (provided some technical requirements, such as e.g. a WiFi enabled car).<br>
-
-(Source: [The 7 Design Principles of a Blockchain Economy] (https://steemit.com/steemit/@antifragile/the-7-design-principles-of-a-blockchain-economy))
+<br><br>
+**Source:** [The 7 Design Principles of a Blockchain Economy] (https://steemit.com/steemit/@antifragile/the-7-design-principles-of-a-blockchain-economy)
 
 # 5. IoT Architecture Classification
 ![](https://picload.org/image/raooapwo/iotarchitecture.png)
