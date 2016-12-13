@@ -19,20 +19,19 @@ As a first step, the product vision board is built to define the vision. The vis
 <br>
 ![](https://i.imgsafe.org/ea468ac1aa.jpg)
 <br><br>
-**Lean Canvas Model** <br>
+##2.2 Lean Canvas Model <br>
 The Lean Canvas Model takes the reader from the actual problem of the user to the solution with its key metrics and the USP, which is in the center of the whole framework. The unfair advantage is a component, which cannot be copied by competitors quickly. Furthermore, channels and segments are defined for marketing activities. Costs and revenue streams are listed below to ensure financial visibility.
 <br>
 ![](https://i.imgsafe.org/ea468471ea.jpg)
 <br><br>
-**Value Proposition Canvas** <br>
+##2.3 Value Proposition Canvas <br>
 The Value Proposition Canvas indeed develops out of the Lean Canvas. It focuses on the customer's job, his pains and gains and what the solution/product changes.
 <br>
 ![](https://i.imgsafe.org/ea555e5258.jpg)
 <br><br>
 **Source:** [Expressive Product Design] (http://www.expressiveproductdesign.com/value-proposition-canvas/)
 <br><br><br>
-
-## 2.2 Subject-based Business Process Modelling <br>
+##2.4 Subject-based Business Process Modelling <br>
 ![](https://i.imgsafe.org/ece3c9d8eb.jpg)
 <br><br>
 Our first scenario describes a used car purchase online. We have identified five roles who are involved in this.
