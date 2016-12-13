@@ -36,7 +36,7 @@ The Value Proposition Canvas indeed develops out of the Lean Canvas. It focuses 
 <br><br>
 Our first scenario describes a used car purchase online. We have identified five roles who are involved in this.
 The car owner has to register on a webpage (www.milechain.de) and integrates the current mileage stats in a community. The car owner has to pay a monthly use fee on milechain.de. The next step would be that the miner receive a certain date and mileage status to verify the car mileage. 
-If the car owner wants to sell his car, he has to upload his car to Autoscout24. The potential car buyer is looking for a car on the platform and is interested in seeing the verified mileage status of the used car. 
+If the car owner wants to sell his car, he has to upload his car to a partner website like autoscout24.de, which uses our widget. The potential car buyer is looking for a car on the platform and is interested in seeing the verified mileage status of the used car. 
 He send a request to see the verified status (mileage history) and if it is positive the car buyer can contact the car owner. If it is negative the potential car buyer get a notification. 
 <br><br>
 ![](https://i.imgsafe.org/ecd5af22c6.jpg)
