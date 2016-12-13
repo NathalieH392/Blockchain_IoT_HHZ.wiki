@@ -45,7 +45,7 @@ Our second scenario describes an offline used car purchase. The first steps are 
 After the car owner has registered on (www.milechain.de) and integrated the mileage status. He has to pay a monthly fee. 
 The miner receives money for proofing mileage date regulary. His task is to verify the car mileage status.  If the car owner wants to sell a car and finds a buyer there is an option that the buyer can request via an app the verified mileage stats (history). The blockchain application only checks the mileage history and if it could be possible. The car owner approves the request and sends the verified mileage to the car buyer if it is verified/true. 
 <br><br><br>
-# 4. Design Principles
+# 3. Design Principles
 <br>
 **Design Patterns are reusable Solutions to common Problems**
 <br>
@@ -87,7 +87,7 @@ In the following, the Design Principles for IoT and Blockchain Appliances are ad
 **Source:** [The 7 Design Principles of a Blockchain Economy] (https://steemit.com/steemit/@antifragile/the-7-design-principles-of-a-blockchain-economy)
 <br><br><br>
 
-# 5. IoT Architecture Classification
+# 4. IoT Architecture Classification
 <br>
 ![](https://picload.org/image/raooapwo/iotarchitecture.png)
 <br><br>
@@ -95,7 +95,7 @@ The explanation of the above shown IoT Architecture can be found in the followin
 ![](https://picload.org/image/raooapcd/architecture_tabelle.png)
 <br><br>
 
-# 6. Business relevant Value
+# 5. Business relevant Value
 (according to E. Fleisch: [What is the Internet of Things? An Economic Perspective](https://www.researchgate.net/publication/46016701_What_is_the_Internet_of_Things_An_Economic_Perspective))<br><br>
 
 ![](https://picload.org/image/raocrpig/fleisch1.jpg)
