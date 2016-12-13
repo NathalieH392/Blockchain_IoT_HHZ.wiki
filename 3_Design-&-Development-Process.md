@@ -14,26 +14,6 @@ That is why we have considered storing the mileage status of cars in a blockchai
 <br><br><br>
 # 2. Entwurf des MVP basierend auf der Design Thinking Methode <br>
 
-## 2.1 Canvas Modelle <br>
-Picture/Text
-<br><br><br>
-
-## 2.2 Subject-based Business Process Modelling <br>
-![](https://i.imgsafe.org/ece3c9d8eb.jpg)
-<br><br>
-Our first scenario describes a used car purchase online. We have identified five roles who are involved in this.
-The car owner has to register on a webpage (www.milechain.de) and integrates the current mileage stats in a community. The car owner has to pay a monthly use fee on milechain.de. The next step would be that the miner receive a certain date and mileage status to verify the car mileage. 
-If the car owner wants to sell his car, he has to upload his car to Autoscout24. The potential car buyer is looking for a car on the platform and is interested in seeing the verified mileage status of the used car. 
-He send a request to see the verified status (mileage history) and if it is positive the car buyer can contact the car owner. If it is negative the potential car buyer get a notification. 
-<br><br>
-![](https://i.imgsafe.org/ecd5af22c6.jpg)
-<br><br>
-Our second scenario describes an offline used car purchase. The first steps are similar to our online use case. 
-After the car owner has registered on milechain.de and integrated the mileage status. He has to pay a monthly fee. 
-The miner receives money for receiving mileage date regulary. His task is to verify the car mileage status.  If the car owner wants to sell a car and finds a buyer there is the option that the buyer can request via an app the verified mileage stats (history). The blockchain application only checks the mileage history. The car owner approves the request and sends the verified mileage to the car buyer if it is verified/true. 
-<br><br><br>
-
-<br>
 **Product Vision Board** <br>
 As a first step, the product vision board is built to define the vision. The vision is created by elaborating on the target group and their anticipated (validated by tests) needs. To overcome those needs a product with its capabilities is explained.
 <br>
@@ -51,6 +31,23 @@ The Value Proposition Canvas indeed develops out of the Lean Canvas. It focuses 
 <br><br>
 **Source:** [Expressive Product Design] (http://www.expressiveproductdesign.com/value-proposition-canvas/)
 <br><br><br>
+
+## 2.2 Subject-based Business Process Modelling <br>
+![](https://i.imgsafe.org/ece3c9d8eb.jpg)
+<br><br>
+Our first scenario describes a used car purchase online. We have identified five roles who are involved in this.
+The car owner has to register on a webpage (www.milechain.de) and integrates the current mileage stats in a community. The car owner has to pay a monthly use fee on milechain.de. The next step would be that the miner receive a certain date and mileage status to verify the car mileage. 
+If the car owner wants to sell his car, he has to upload his car to Autoscout24. The potential car buyer is looking for a car on the platform and is interested in seeing the verified mileage status of the used car. 
+He send a request to see the verified status (mileage history) and if it is positive the car buyer can contact the car owner. If it is negative the potential car buyer get a notification. 
+<br><br>
+![](https://i.imgsafe.org/ecd5af22c6.jpg)
+<br><br>
+Our second scenario describes an offline used car purchase. The first steps are similar to our online use case. 
+After the car owner has registered on milechain.de and integrated the mileage status. He has to pay a monthly fee. 
+The miner receives money for receiving mileage date regulary. His task is to verify the car mileage status.  If the car owner wants to sell a car and finds a buyer there is the option that the buyer can request via an app the verified mileage stats (history). The blockchain application only checks the mileage history. The car owner approves the request and sends the verified mileage to the car buyer if it is verified/true. 
+<br><br><br>
+
+
 # 4. Design Principles
 <br>
 **Design Patterns are reusable Solutions to common Problems**
