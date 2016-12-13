@@ -14,7 +14,7 @@ That is why we have considered storing the mileage status of cars in a blockchai
 <br><br><br>
 # 2. Entwurf des MVP basierend auf der Design Thinking Methode <br>
 
-**Product Vision Board** <br>
+##2.1 Product Vision Board <br>
 As a first step, the product vision board is built to define the vision. The vision is created by elaborating on the target group and their anticipated (validated by tests) needs. To overcome those needs a product with its capabilities is explained.
 <br>
 ![](https://i.imgsafe.org/ea468ac1aa.jpg)
