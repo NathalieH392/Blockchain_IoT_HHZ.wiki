@@ -1,12 +1,12 @@
 # 1. Presentation of Idea "MileChain"
-## 1.1 Background
+## 1.1 Background <br>
 The 'use case' of the project aims at making selling of private-owned cars more transparent. As of now it often happens that the buyer gets fooled by the seller because of conscious changes to the mileage status. According to a report in the [Computerwoche](http://www.computerwoche.de/a/blockchain-im-einsatz,3316539,2), the resulting damage can be estimated at round about six billion euros per year.
-
-More information: https://www.heise.de/newsticker/meldung/Initiative-aus-Niedersachsen-Car-Pass-gegen-Tachoschwindel-3492251.html
-
-## 1.2 Proposed Solution
+<br><br>
+**Source:** [Heise] (https://www.heise.de/newsticker/meldung/Initiative-aus-Niedersachsen-Car-Pass-gegen-Tachoschwindel-3492251.html)
+<br><br><br>
+## 1.2 Proposed Solution <br>
 That is why we have considered storing the mileage status of cars in a blockchain so that at any time the current mileage status can be tracked and reviewed. Thus, it would be impossible to change them afterwards. It is important that we determine certain places where the mileage status is transferred. The neighborhood and the parking lot of the current employing company are taken as examples here. The only important thing is that there needs to be WLAN or any other internet connectivity in the cars. As soon as the car gets in the range of the neighborhood or parking spot at the workplace and stays there for more than 30 minutes, the current mileage status would be read and transmitted with the help of surrounding cars. Then, the transferred mileage status would be verified with the aid of the _smart_ _contract_ technology. This works in such a way that it would be checked whether the transferred mileage number is higher than the last stored mileage number plus it is checked of the difference between the two numbers is reasonable (that means if the time between two mileage status is 7 seven days, and the mileage status only increased by 10 km - this leads to an alert within the blockchain community and no consensus). If so, a new block would be generated and added to the blockchain. This would be repeated each time a car comes into the range of a receiver. If the owner wants to sell the car, the buyer looks at the mileage status using the blockchain technology included in the MileChain App or the "verified by MileChain" symbol on online car marketplaces like autoscout24.de and be sure everything is correct. Thus, the private sale would be more secure and transparent than ever before.
-
+<br><br><br>
 ##1.3 Application of Blockchain Characteristics to MileChain Use Case
 ![](https://i.imgsafe.org/ec60921fb2.jpeg)
 Source: [Blockchain Technology](https://github.com/NathalieH392/Blockchain_IoT_HHZ/wiki/1_Introduction#12-blockchain-technology)
