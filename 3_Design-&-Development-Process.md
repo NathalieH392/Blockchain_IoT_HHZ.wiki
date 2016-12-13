@@ -74,10 +74,11 @@ In the following, the Design Principles for IoT and Blockchain Appliances are ad
  * _Manual Override:_ This principle does not apply to Blockchain applications. The car users cannot manually override the automated settings set by the Blockchain technology - i.e. the mileage data - as this would collide with the Blockchain principle of Integrity.<br>
  * _Feedback:_ Although the Blockchain technology operates in invisible and cannot manually be overrode, the Blockchain technology and its status still need to be transparent and accountable. That means car owners and prospect buyers of vehicles need to be able to access the Blockchain data.
 <br>
-<br>
+
 **Source:** [Selected Design Principles (Page 35)] (http://kfrusrv1.reutlingen-university.de/moodle/pluginfile.php/10316/mod_resource/content/0/05_IoT_Anwendungen.pdf)
-<br><br>
 <br>
+<br>
+
 **Design Principles for Blockchain based Appliances** <br>
  * _Networked Integrity:_ The Mileage Blockchain is spread out over several community members, i.e. car owners. Therefore it is called "networked". The participants in the Mileage Blockchain economy are incentivized to maintain "integrity", as every interaction is indelibly recorded.<br>
  * _Distributed Power:_ No single car holder or organization has outsized control over the whole Mileage Blockchain or access to an outsized amount of mileage data.<br>
@@ -87,9 +88,9 @@ In the following, the Design Principles for IoT and Blockchain Appliances are ad
  * _Rights preserved:_ Rights and freedoms are clear and enforceable, as they become part of the Blockchain (e.g. rights of miners, i.e. neighborhood / colleague cars). Transactions (i.e. adding the vehicle's new mileage to the Blockchain) are only allowed to proceed when predefined benchmarks have been reached and agreed upon by all parties (miners, i.e. neighborhood & colleague cars).<br>
  * _Inclusion:_ Every car holder or prospective car buyer in the world should have the ability to participate in the global Mileage Blockchain economy (provided some technical requirements, such as e.g. a WiFi enabled car).<br>
 <br>
-<br>
+
 **Source:** [The 7 Design Principles of a Blockchain Economy] (https://steemit.com/steemit/@antifragile/the-7-design-principles-of-a-blockchain-economy)
-<br><br>
+<br><br><br>
 
 # 5. IoT Architecture Classification
 <br>
