@@ -10,7 +10,7 @@ Bitcoin is a decentralized payment system that can be used all over the world, a
 **Flight failure insurance** <br>
 According to Bolten, blockchain also allows for more flexible business models, for example through so-called Smart Contracts in the insurance sector. For example, if a flight failure insurance is completed and the flight is actually canceled, the information on the blockchain about the completion of the insurance is supplemented by the new information that the flight has failed. Afterwards, all processes such as refunds are processed automatically. This way, the policyholder gets his money back without having to make any reports or that any backoffice processes become necessary.
 <br><br>
-**Source:** [Interlligente Welt] (http://intelligente-welt.de/concar-expo-disruption-trifft-vernetzte-autos/#more-16178)
+**Source:** [Intelligente Welt] (http://intelligente-welt.de/concar-expo-disruption-trifft-vernetzte-autos/#more-16178)
 <br><br><br>
 **Cross-border payments** <br>
 The blockchain can improve many processes within the financial sector, such as cross-border payments. The transfer of value has always been an expensive and slow process. This is particularly true for cross-border payments. The blockchain is able to speed up and simplify this process - and also reduces the costs significantly. For instance, if a person wants to transfer money from Europe to their family in the Philippines, who have an account with a local bank, it takes a number of banks (and currencies) before the money can be collected. Using services like Western Union for the same transaction is faster but very expensive.
