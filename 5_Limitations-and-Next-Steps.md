@@ -3,6 +3,7 @@
 * Determination of Design Principles for IoT and Blockchain was difficult
 * It was challenging to create the link between the use case and the technical realization as the team was divided up in two separate teams
 * Limited tool choice for S-BPM modelling in this context
+<br>
 
 ## Team Development
 * Steps are starting each day at zero - mileage status however is constantly added up
