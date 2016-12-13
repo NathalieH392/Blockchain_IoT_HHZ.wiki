@@ -12,7 +12,7 @@ That is why we have considered storing the mileage status of cars in a blockchai
 <br><br>
 **Source:** [Blockchain Technology] (https://github.com/NathalieH392/Blockchain_IoT_HHZ/wiki/1_Introduction#12-blockchain-technology)
 <br><br><br>
-# 2. Definition of the Minimal Viable Product (MVP) based on the Design Thinking Method <br>
+# 2. Definition of the Minimal Viable Product (MVP) <br>
 
 ##2.1 Product Vision Board <br>
 As a first step, the product vision board is built to define the vision. The vision is created by elaborating on the target group and their anticipated (validated by tests) needs. To overcome those needs a product with its capabilities is explained.
@@ -22,12 +22,12 @@ As a first step, the product vision board is built to define the vision. The vis
 ##2.2 Lean Canvas Model <br>
 The Lean Canvas Model takes the reader from the actual problem of the user to the solution with its key metrics and the USP, which is in the center of the whole framework. The unfair advantage is a component, which cannot be copied by competitors quickly. Furthermore, channels and segments are defined for marketing activities. Costs and revenue streams are listed below to ensure financial visibility.
 <br>
-![](https://i.imgsafe.org/ea468471ea.jpg)
+![](https://i.imgsafe.org/fbd136db2e.jpg)
 <br><br>
 ##2.3 Value Proposition Canvas <br>
 The Value Proposition Canvas indeed develops out of the Lean Canvas. It focuses on the customer's job, his pains and gains and what the solution/product changes.
 <br>
-![](https://i.imgsafe.org/fbd136db2e.jpgg)
+![](https://i.imgsafe.org/ea555e5258.jpg)
 <br><br>
 **Source:** [Expressive Product Design] (http://www.expressiveproductdesign.com/value-proposition-canvas/)
 <br><br><br>
