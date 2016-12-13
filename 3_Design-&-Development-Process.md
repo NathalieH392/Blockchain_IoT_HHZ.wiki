@@ -35,14 +35,14 @@ The Value Proposition Canvas indeed develops out of the Lean Canvas. It focuses 
 ![](https://i.imgsafe.org/ece3c9d8eb.jpg)
 <br><br>
 Our first scenario describes a used car purchase online. We have identified five roles who are involved in this.
-The car owner has to register on a webpage (bit.ly/milechain) and integrates the current mileage stats in a community. The car owner has to pay a monthly use fee on milechain.de. The next step would be that the miner receive a certain date and mileage status to verify the car mileage. 
+The car owner has to register on a webpage ([www.milechain.de](bit.ly/milechain)) and integrates the current mileage stats in a community. The car owner has to pay a monthly use fee on milechain.de. The next step would be that the miner receive a certain date and mileage status to verify the car mileage. 
 If the car owner wants to sell his car, he has to upload his car to a partner website like autoscout24.de, which uses our widget. The potential car buyer is looking for a car on the platform and is interested in seeing the verified mileage status of the used car. 
 He send a request to see the verified status (mileage history) and if it is positive the car buyer can contact the car owner. If it is negative the potential car buyer get a notification. 
 <br><br>
 ![](https://i.imgsafe.org/ecd5af22c6.jpg)
 <br><br>
 Our second scenario describes an offline used car purchase. The first steps are similar to our online use case. We defined 4 roles who are involved.
-After the car owner has registered on bit.ly/milechain and integrated the mileage status. He has to pay a monthly fee. 
+After the car owner has registered on [www.milechain.de](bit.ly/milechain) and integrated the mileage status. He has to pay a monthly fee. 
 The miner receives money for proofing mileage date regulary. His task is to verify the car mileage status.  If the car owner wants to sell a car and finds a buyer there is an option that the buyer can request via an app the verified mileage stats (history). The blockchain application only checks the mileage history and if it could be possible. The car owner approves the request and sends the verified mileage to the car buyer if it is verified/true. 
 <br><br><br>
 # 4. Design Principles
