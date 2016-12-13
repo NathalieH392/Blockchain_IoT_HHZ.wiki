@@ -27,7 +27,7 @@ The Lean Canvas Model takes the reader from the actual problem of the user to th
 ##2.3 Value Proposition Canvas <br>
 The Value Proposition Canvas indeed develops out of the Lean Canvas. It focuses on the customer's job, his pains and gains and what the solution/product changes.
 <br>
-![](https://i.imgsafe.org/ea555e5258.jpg)
+![](https://i.imgsafe.org/fbd136db2e.jpgg)
 <br><br>
 **Source:** [Expressive Product Design] (http://www.expressiveproductdesign.com/value-proposition-canvas/)
 <br><br><br>
